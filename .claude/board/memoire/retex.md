@@ -26,3 +26,5 @@ Le Directeur général relit ce fichier au début de chaque séance `/board` et 
 - Les champs structurés des annonces classent mal la nature du bien. Lire la description pour écarter les locaux commerciaux, les ventes occupées et les données manquantes avant de calculer des écarts au marché : un écart extrême est presque toujours une erreur de catégorie.
 - Transmettre au contrôleur les réponses de Théophile mot pour mot, jamais résumées : un résumé ambigu a fait croire à un critère inversé.
 - Dans un texte destiné à Théophile, distinguer ce qui est écrit dans la source de ce qui est déduit : une déduction présentée comme un fait a été prise à défaut par le contrôle, et elle ne doit pas peser autant qu'un fait dans un score.
+- Une règle annoncée dans le texte d'un livrable n'était pas appliquée aux données (des biens « retirés » restaient dans la liste) : chaque règle écrite doit être un filtre dans le code, vérifié ligne par ligne au contrôle.
+- Le contrôleur sans contexte a contesté un choix fait par Théophile lui-même : lui transmettre à chaque contrôle le registre complet des critères décidés, avec les mots exacts de Théophile.
