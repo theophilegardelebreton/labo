@@ -30,6 +30,8 @@ def collect():
                 quartier = (a.get("district") or {}).get("libelle")
                 if ville == "Fontenay-sous-Bois" and quartier not in FONTENAY_QUARTIERS:
                     continue
+                if ville == "Saint-Maur-des-Fossés" and quartier != "Vieux-Saint-Maur":  # Saint-Maur Village
+                    continue
                 if ville == "Le Perreux-sur-Marne" and quartier == "Joncs Marins":
                     continue
                 ads[a["id"]] = {"ville": ville, "quartier": quartier, "prix": a["price"], "surface": a.get("surfaceArea"),

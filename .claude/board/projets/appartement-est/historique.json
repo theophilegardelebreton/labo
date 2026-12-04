@@ -53,24 +53,6 @@
   "retiree": null,
   "quartier": "Est"
  },
- "ag440414-549296345": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 479000,
-  "surface": 80,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag440414-549296345",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    479000
-   ]
-  ],
-  "retiree": null,
-  "quartier": null
- },
  "ag750129-550814459": {
   "ville": "Vincennes",
   "prix": 745000,
@@ -88,24 +70,6 @@
   ],
   "retiree": null,
   "quartier": "Ouest"
- },
- "ag750129-561053606": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 717000,
-  "surface": 104,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag750129-561053606",
-  "premiere_vue": "2026-11-19",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    717000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Saint-Maur-Créteil"
  },
  "ag753296-560955881": {
   "ville": "Saint-Maur-des-Fossés",
@@ -142,24 +106,6 @@
   ],
   "retiree": null,
   "quartier": "Bas Montreuil - Bobillot"
- },
- "ag755942-561810089": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 560000,
-  "surface": 108,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/ag755942-561810089",
-  "premiere_vue": "2026-11-21",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    560000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
  },
  "ag756444-536903591": {
   "ville": "Montreuil",
@@ -377,42 +323,6 @@
   "retiree": null,
   "quartier": "Vieux-Saint-Maur"
  },
- "ag942319-502947971": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 375000,
-  "surface": 86,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag942319-502947971",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    375000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Parc de Saint-Maur"
- },
- "ag942319-528393602": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 595000,
-  "surface": 107,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag942319-528393602",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    595000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
  "ag942319-544042937": {
   "ville": "Montreuil",
   "prix": 720000,
@@ -430,78 +340,6 @@
   ],
   "retiree": null,
   "quartier": "Bas Montreuil - République"
- },
- "ag942319-561520034": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 499000,
-  "surface": 85,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/ag942319-561520034",
-  "premiere_vue": "2026-11-20",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    499000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
- "ag942319-564358964": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 375000,
-  "surface": 86,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag942319-564358964",
-  "premiere_vue": "2026-12-02",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    375000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "ag942319-564358994": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 595000,
-  "surface": 107,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag942319-564358994",
-  "premiere_vue": "2026-12-02",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    595000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Parc de Saint-Maur"
- },
- "ag942319-564359078": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 499000,
-  "surface": 86,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/ag942319-564359078",
-  "premiere_vue": "2026-12-02",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    499000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Saint-Maur-des-Fossés"
  },
  "ag942538-501867647": {
   "ville": "Saint-Maur-des-Fossés",
@@ -575,42 +413,6 @@
   "retiree": null,
   "quartier": "Vieux-Saint-Maur"
  },
- "ag942538-553208951": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 640000,
-  "surface": 115,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag942538-553208951",
-  "premiere_vue": "2026-10-08",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    640000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "ag942542-523825631": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 275000,
-  "surface": 72,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/ag942542-523825631",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    275000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
  "ag942542-553033640": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 499000,
@@ -646,96 +448,6 @@
   ],
   "retiree": null,
   "quartier": "Le Port sous La Lune"
- },
- "ag942763-561238214": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 750000,
-  "surface": 177,
-  "chambres": 4,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/ag942763-561238214",
-  "premiere_vue": "2026-11-19",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    750000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
- "ag943091-521235278": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 600000,
-  "surface": 80,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag943091-521235278",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    600000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "ag943091-521235287": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 690000,
-  "surface": 73,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag943091-521235287",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    690000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "ag943091-521235302": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 600000,
-  "surface": 85,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag943091-521235302",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    600000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "ag943091-522412520": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 660000,
-  "surface": 85,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag943091-522412520",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    660000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
  },
  "ag943091-523626986": {
   "ville": "Le Perreux-sur-Marne",
@@ -845,24 +557,6 @@
   "retiree": null,
   "quartier": "Thillards"
  },
- "ag943091-525341684": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 695000,
-  "surface": 92,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag943091-525341684",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    695000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Saint-Maur-Créteil"
- },
  "ag943091-555236327": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 630000,
@@ -917,24 +611,6 @@
   "retiree": null,
   "quartier": "Vieux-Saint-Maur"
  },
- "ag943161-549917564": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 646875,
-  "surface": 110,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag943161-549917564",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    646875
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
  "ag943161-549917567": {
   "ville": "Nogent-sur-Marne",
   "prix": 291200,
@@ -971,24 +647,6 @@
   "retiree": null,
   "quartier": "Plaisance"
  },
- "apimo-85388570": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 590000,
-  "surface": 104,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/apimo-85388570",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    590000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Saint-Maur-des-Fossés"
- },
  "apimo-85954252": {
   "ville": "Nogent-sur-Marne",
   "prix": 630000,
@@ -1006,60 +664,6 @@
   ],
   "retiree": null,
   "quartier": "Beauté Baltard"
- },
- "apimo-86110388": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 532000,
-  "surface": 87,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/apimo-86110388",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    532000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
- "apimo-86110439": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 532000,
-  "surface": 87,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/apimo-86110439",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    532000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
- "apimo-86679171": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 525000,
-  "surface": 97,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/apimo-86679171",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    525000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
  },
  "apimo-86891245": {
   "ville": "Nogent-sur-Marne",
@@ -1133,60 +737,6 @@
   "retiree": null,
   "quartier": "Centre Nord"
  },
- "apimo-87164735": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 498000,
-  "surface": 96,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/apimo-87164735",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    498000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Varenne"
- },
- "apimo-87164912": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 535000,
-  "surface": 88,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/apimo-87164912",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    535000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
- "apimo-87194715": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 399000,
-  "surface": 94,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/apimo-87194715",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    399000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
  "apimo-87349121": {
   "ville": "Vincennes",
   "prix": 520000,
@@ -1204,42 +754,6 @@
   ],
   "retiree": null,
   "quartier": "Vincennes"
- },
- "apimo-87355362": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 695000,
-  "surface": 88.68,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/apimo-87355362",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    695000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Champignol"
- },
- "apimo-87355364": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 695000,
-  "surface": 88.68,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/apimo-87355364",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    695000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Champignol"
  },
  "apimo-87411521": {
   "ville": "Le Perreux-sur-Marne",
@@ -1259,24 +773,6 @@
   "retiree": null,
   "quartier": "Pont de Bry"
  },
- "apimo-87432184": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 500000,
-  "surface": 98,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/apimo-87432184",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    500000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Parc de Saint-Maur"
- },
  "apimo-87517274": {
   "ville": "Vincennes",
   "prix": 780000,
@@ -1294,24 +790,6 @@
   ],
   "retiree": null,
   "quartier": "Centre Nord"
- },
- "apimo-87530799": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 595000,
-  "surface": 113.31,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/apimo-87530799",
-  "premiere_vue": "2026-11-16",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    595000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Varenne"
  },
  "apimo-87542583": {
   "ville": "Vincennes",
@@ -1403,24 +881,6 @@
   "retiree": null,
   "quartier": "Centre-ville - Quais d'Argonne"
  },
- "apimo-87665420": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 595000,
-  "surface": 113.31,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/apimo-87665420",
-  "premiere_vue": "2026-11-28",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    595000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Varenne"
- },
  "apimo-87665785": {
   "ville": "Montreuil",
   "prix": 678000,
@@ -1457,24 +917,6 @@
   "retiree": null,
   "quartier": "Vieux-Saint-Maur"
  },
- "century-21-202_3300_1558": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 395000,
-  "surface": 87.97,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_3300_1558",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    395000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
  "century-21-202_3300_1793": {
   "ville": "Saint-Maur-des-Fossés",
   "prix": 480000,
@@ -1492,78 +934,6 @@
   ],
   "retiree": null,
   "quartier": "Vieux-Saint-Maur"
- },
- "century-21-202_3300_1900": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 659000,
-  "surface": 100.92,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_3300_1900",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    659000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Varenne"
- },
- "century-21-202_3300_2047": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 520000,
-  "surface": 93.71,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_3300_2047",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    520000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "century-21-202_3300_2073": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 350000,
-  "surface": 75.43,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_3300_2073",
-  "premiere_vue": "2026-10-08",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    350000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
- "century-21-202_3301_921": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 525000,
-  "surface": 97.01,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_3301_921",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    525000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Saint-Maur-Créteil"
  },
  "century-21-202_3558_1637": {
   "ville": "Nogent-sur-Marne",
@@ -1871,24 +1241,6 @@
   "retiree": null,
   "quartier": "Thillards"
  },
- "gedeon-34303470": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 770000,
-  "surface": 184,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/gedeon-34303470",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    770000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Saint-Maur-Créteil"
- },
  "guy-hoquet-18-GT0188-2458": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 445000,
@@ -1978,24 +1330,6 @@
   ],
   "retiree": null,
   "quartier": "Pont de Bry"
- },
- "hektor-agencerasle-4910": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 361000,
-  "surface": 90.29,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/hektor-agencerasle-4910",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    361000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
  },
  "hektor-asster75-67608": {
   "ville": "Le Perreux-sur-Marne",
@@ -2087,24 +1421,6 @@
   "retiree": null,
   "quartier": "Le Bois Porte de Nogent"
  },
- "hektor-kingimmobilier-2338": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 540000,
-  "surface": 79.99,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/hektor-kingimmobilier-2338",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    540000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
  "hektor-majimmo94-2176": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 690000,
@@ -2140,60 +1456,6 @@
   ],
   "retiree": null,
   "quartier": "Centre-ville - Quais d'Argonne"
- },
- "hektor-parlonsimmo1-5946": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 650000,
-  "surface": 80.9,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/hektor-parlonsimmo1-5946",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    650000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Varenne"
- },
- "hektor-parlonsimmo1-6866": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 635000,
-  "surface": 75.86,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/hektor-parlonsimmo1-6866",
-  "premiere_vue": "2026-11-17",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    635000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Saint-Maur-Créteil"
- },
- "hektor-partenaireresid-1261": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 700000,
-  "surface": 145,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/hektor-partenaireresid-1261",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    700000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Parc de Saint-Maur"
  },
  "hektor-sia-immo-2431": {
   "ville": "Vincennes",
@@ -2231,24 +1493,6 @@
   "retiree": null,
   "quartier": "Pont de Bry"
  },
- "iad-france-2014310": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 275000,
-  "surface": 70,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/iad-france-2014310",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    275000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
  "iad-france-2053228": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 594000,
@@ -2284,42 +1528,6 @@
   ],
   "retiree": null,
   "quartier": "Pont de Bry"
- },
- "iad-france-2060497": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 759000,
-  "surface": 131,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/iad-france-2060497",
-  "premiere_vue": "2026-11-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    759000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "iad-france-2060752": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 520000,
-  "surface": 93.71,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/iad-france-2060752",
-  "premiere_vue": "2026-11-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    520000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
  },
  "iad-france-2098465": {
   "ville": "Le Perreux-sur-Marne",
@@ -2393,24 +1601,6 @@
   "retiree": null,
   "quartier": "Nogent Village"
  },
- "iad-france-2161795": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 559900,
-  "surface": 104,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/iad-france-2161795",
-  "premiere_vue": "2026-11-17",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    559900
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Varenne"
- },
  "ifsp6a-5146357": {
   "ville": "Nogent-sur-Marne",
   "prix": 715000,
@@ -2428,24 +1618,6 @@
   ],
   "retiree": null,
   "quartier": "Beauté Baltard"
- },
- "ifsp6a-5498634": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 419000,
-  "surface": 81,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ifsp6a-5498634",
-  "premiere_vue": "2026-11-24",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    419000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Varenne"
  },
  "immo-facile-59097332": {
   "ville": "Le Perreux-sur-Marne",
@@ -2482,42 +1654,6 @@
   ],
   "retiree": null,
   "quartier": "Thillards"
- },
- "immo-facile-59316612": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 525000,
-  "surface": 97.01,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-59316612",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    525000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "immo-facile-59392890": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 698000,
-  "surface": 106,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-59392890",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    698000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Champignol"
  },
  "immo-facile-59443025": {
   "ville": "Nogent-sur-Marne",
@@ -2573,24 +1709,6 @@
   "retiree": null,
   "quartier": "Nogent Village"
  },
- "immo-facile-59825301": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 379000,
-  "surface": 93.06,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/immo-facile-59825301",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    379000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Pie"
- },
  "immo-facile-59846465": {
   "ville": "Nogent-sur-Marne",
   "prix": 749000,
@@ -2626,24 +1744,6 @@
   ],
   "retiree": null,
   "quartier": "Pont de Bry"
- },
- "immo-facile-60552236": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 470000,
-  "surface": 84.67,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-60552236",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    470000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
  },
  "immo-facile-60559115": {
   "ville": "Nogent-sur-Marne",
@@ -2789,24 +1889,6 @@
   "retiree": null,
   "quartier": "Centre-ville - Quais d'Argonne"
  },
- "immo-facile-61456365": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 436000,
-  "surface": 90.97,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61456365",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    436000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
  "immo-facile-61473577": {
   "ville": "Nogent-sur-Marne",
   "prix": 399000,
@@ -2824,24 +1906,6 @@
   ],
   "retiree": null,
   "quartier": "Plaisance"
- },
- "immo-facile-61508569": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 646875,
-  "surface": 110.55,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61508569",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    646875
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
  },
  "immo-facile-61636298": {
   "ville": "Nogent-sur-Marne",
@@ -2878,24 +1942,6 @@
   ],
   "retiree": null,
   "quartier": "Centre-ville - Quais d'Argonne"
- },
- "immo-facile-61723139": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 635000,
-  "surface": 111.33,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61723139",
-  "premiere_vue": "2026-11-11",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    635000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Parc de Saint-Maur"
  },
  "immo-facile-61728002": {
   "ville": "Nogent-sur-Marne",
@@ -3203,78 +2249,6 @@
   "retiree": null,
   "quartier": "Prairie de Nogent - Parclairs"
  },
- "laforet-immo-facile-52981599": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 395000,
-  "surface": 88,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/laforet-immo-facile-52981599",
-  "premiere_vue": "2026-10-17",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    395000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
- "laforet-immo-facile-52997479": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 525000,
-  "surface": 97.01,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/laforet-immo-facile-52997479",
-  "premiere_vue": "2026-10-26",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    525000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "laforet-immo-facile-53000690": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 279000,
-  "surface": 62.12,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/laforet-immo-facile-53000690",
-  "premiere_vue": "2026-11-28",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    279000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Pie"
- },
- "laforet-immo-facile-53046465": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 390000,
-  "surface": 85,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/laforet-immo-facile-53046465",
-  "premiere_vue": "2026-11-28",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    390000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
  "laforet-immo-facile-53047408": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 682500,
@@ -3292,24 +2266,6 @@
   ],
   "retiree": null,
   "quartier": "Thillards"
- },
- "legget-PRO3HKHEMPRM": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 665000,
-  "surface": 103,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/legget-PRO3HKHEMPRM",
-  "premiere_vue": "2026-10-21",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    665000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Varenne"
  },
  "megagence-1-211085": {
   "ville": "Le Perreux-sur-Marne",
@@ -3473,24 +2429,6 @@
   "retiree": null,
   "quartier": "Pont de Bry"
  },
- "netty-haas-appt-2636": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 620000,
-  "surface": 114,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/netty-haas-appt-2636",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    620000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
  "netty-loger-appt-3019": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 445000,
@@ -3508,60 +2446,6 @@
   ],
   "retiree": null,
   "quartier": "Centre-ville - Quais d'Argonne"
- },
- "netty-objois-appt-2547": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 630000,
-  "surface": 109.8,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/netty-objois-appt-2547",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    630000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Saint-Maur-des-Fossés"
- },
- "realty-cxoqtyv2vfb2zdk3ockuems424": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 540000,
-  "surface": 94,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/realty-cxoqtyv2vfb2zdk3ockuems424",
-  "premiere_vue": "2026-11-30",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    540000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
- "realty-xf74nrvlfrafdmq6lcu3xmc5wi": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 270000,
-  "surface": 114,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/realty-xf74nrvlfrafdmq6lcu3xmc5wi",
-  "premiere_vue": "2026-12-01",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    270000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
  },
  "safti-1-1578725": {
   "ville": "Le Perreux-sur-Marne",
@@ -3581,24 +2465,6 @@
   "retiree": null,
   "quartier": "Centre-ville - Quais d'Argonne"
  },
- "safti-1-1648613": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 465000,
-  "surface": 90,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/safti-1-1648613",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    465000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
  "safti-1-1704033": {
   "ville": "Nogent-sur-Marne",
   "prix": 599000,
@@ -3616,78 +2482,6 @@
   ],
   "retiree": null,
   "quartier": "Le Bois Porte de Nogent"
- },
- "safti-1-1712528": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 395000,
-  "surface": 88,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/safti-1-1712528",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    395000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
- "safti-1-1722921": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 435000,
-  "surface": 84,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/safti-1-1722921",
-  "premiere_vue": "2026-10-05",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    435000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "safti-1-1732689": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 375000,
-  "surface": 84,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/safti-1-1732689",
-  "premiere_vue": "2026-10-23",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    375000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Pie"
- },
- "safti-1-1748980": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 510000,
-  "surface": 79,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/safti-1-1748980",
-  "premiere_vue": "2026-12-01",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    510000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Parc de Saint-Maur"
  },
  "hektor-annecarole94170-71237": {
   "ville": "Le Perreux-sur-Marne",
@@ -4301,78 +3095,6 @@
   "retiree": null,
   "quartier": "Bas Montreuil - Bobillot"
  },
- "iad-france-2131136": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 270000,
-  "surface": 77,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2131136",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    270000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "safti-1-1715520": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 289000,
-  "surface": 65,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/safti-1-1715520",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    289000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Pie"
- },
- "iad-france-2123415": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 320000,
-  "surface": 77.64,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2123415",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    320000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
- "safti-1-1643220": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 320000,
-  "surface": 77,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/safti-1-1643220",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    320000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Les Mûriers"
- },
  "century-21-202_3887_5": {
   "ville": "Saint-Maur-des-Fossés",
   "prix": 320000,
@@ -4390,240 +3112,6 @@
   ],
   "retiree": null,
   "quartier": "Vieux-Saint-Maur"
- },
- "century-21-202_2135_15557": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 370000,
-  "surface": 96,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_2135_15557",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    370000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "netty-company51692kel-appt-160677": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 380000,
-  "surface": 70.42,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/netty-company51692kel-appt-160677",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    380000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Saint-Maur-des-Fossés"
- },
- "flatbay-112791": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 418000,
-  "surface": 71.61,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/flatbay-112791",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    418000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "immo-facile-57318470": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 439000,
-  "surface": 80,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/immo-facile-57318470",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    439000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "ag943091-558107939": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 445000,
-  "surface": 78,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ag943091-558107939",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    445000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Saint-Maur-Créteil"
- },
- "century-21-202_3677_438": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 483000,
-  "surface": 92.76,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/century-21-202_3677_438",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    483000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Pie"
- },
- "iad-france-2029571": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 520000,
-  "surface": 98.5,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2029571",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    520000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Pie"
- },
- "iad-france-2163414": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 522000,
-  "surface": 79,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2163414",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    522000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Varenne"
- },
- "century-21-202_2135_16004": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 535000,
-  "surface": 92.75,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/century-21-202_2135_16004",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    535000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Pie"
- },
- "century-21-202_2135_16296": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 550000,
-  "surface": 99.32,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/century-21-202_2135_16296",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    550000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Parc de Saint-Maur"
- },
- "iad-france-2171851": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 600000,
-  "surface": 76.6,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2171851",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    600000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "La Varenne"
- },
- "ifsp6a-5230036": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 699000,
-  "surface": 83.78,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ifsp6a-5230036",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    699000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
- },
- "safti-1-1745476": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 720000,
-  "surface": 136,
-  "chambres": 4,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/safti-1-1745476",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    720000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Adamville"
  },
  "immo-facile-61790087": {
   "ville": "Fontenay-sous-Bois",
