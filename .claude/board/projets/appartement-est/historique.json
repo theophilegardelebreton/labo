@@ -665,24 +665,6 @@
   "retiree": null,
   "quartier": "Les Mûriers"
  },
- "ag942763-563607095": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 499000,
-  "surface": 97,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag942763-563607095",
-  "premiere_vue": "2026-11-29",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    499000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Joncs Marins"
- },
  "ag943091-521235278": {
   "ville": "Saint-Maur-des-Fossés",
   "prix": 600000,
@@ -1996,24 +1978,6 @@
   ],
   "retiree": null,
   "quartier": "Pont de Bry"
- },
- "guy-hoquet-18-GT0188-V1802-4P-3CH": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 299000,
-  "surface": 67.55,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0188-V1802-4P-3CH",
-  "premiere_vue": "2026-11-03",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    299000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Joncs Marins"
  },
  "hektor-agencerasle-4910": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3365,24 +3329,6 @@
   "retiree": null,
   "quartier": "Centre-ville - Quais d'Argonne"
  },
- "nestenn-1-99939580502": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 279000,
-  "surface": 68.36,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/nestenn-1-99939580502",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    279000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Joncs Marins"
- },
  "netty-company51692kel-appt-160094": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 555000,
@@ -3742,60 +3688,6 @@
   ],
   "retiree": null,
   "quartier": "Parc de Saint-Maur"
- },
- "immo-facile-61068438": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 291000,
-  "surface": 68,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/immo-facile-61068438",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    291000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Joncs Marins"
- },
- "ag942571-563229215": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 294000,
-  "surface": 67,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ag942571-563229215",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    294000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Joncs Marins"
- },
- "ag942480-548662547": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 295000,
-  "surface": 67,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ag942480-548662547",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    295000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Joncs Marins"
  },
  "hektor-annecarole94170-71237": {
   "ville": "Le Perreux-sur-Marne",

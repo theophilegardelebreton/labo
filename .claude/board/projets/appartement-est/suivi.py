@@ -30,6 +30,8 @@ def collect():
                 quartier = (a.get("district") or {}).get("libelle")
                 if ville == "Fontenay-sous-Bois" and quartier not in FONTENAY_QUARTIERS:
                     continue
+                if ville == "Le Perreux-sur-Marne" and quartier == "Joncs Marins":
+                    continue
                 ads[a["id"]] = {"ville": ville, "quartier": quartier, "prix": a["price"], "surface": a.get("surfaceArea"),
                                 "chambres": a.get("bedroomsQuantity"), "ascenseur": a.get("hasElevator"),
                                 "url": "https://www.bienici.com/annonce/" + a["id"]}
