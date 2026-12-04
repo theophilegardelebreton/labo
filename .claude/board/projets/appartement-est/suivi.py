@@ -32,6 +32,8 @@ def collect():
                     continue
                 if ville == "Saint-Maur-des-Fossés" and quartier != "Vieux-Saint-Maur":  # Saint-Maur Village
                     continue
+                if ville == "Nogent-sur-Marne" and quartier == "Le Port sous La Lune":  # bord de Marne
+                    continue
                 if ville == "Le Perreux-sur-Marne" and quartier == "Joncs Marins":
                     continue
                 ads[a["id"]] = {"ville": ville, "quartier": quartier, "prix": a["price"], "surface": a.get("surfaceArea"),

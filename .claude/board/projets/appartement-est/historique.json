@@ -431,24 +431,6 @@
   "retiree": null,
   "quartier": "Pont de Bry"
  },
- "ag942763-549899873": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 399000,
-  "surface": 82,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag942763-549899873",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    399000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
- },
  "ag943091-523626986": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 579000,
@@ -1007,24 +989,6 @@
   "retiree": null,
   "quartier": "Vieux-Saint-Maur"
  },
- "dr-house-immo-1-1141234": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 415000,
-  "surface": 94.9,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/dr-house-immo-1-1141234",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    415000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
- },
  "era-2-60832854": {
   "ville": "Vincennes",
   "prix": 628000,
@@ -1547,24 +1511,6 @@
   "retiree": null,
   "quartier": "Thillards"
  },
- "iad-france-2108532": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 463000,
-  "surface": 90.1,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/iad-france-2108532",
-  "premiere_vue": "2026-11-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    463000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
- },
  "iad-france-2111056": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 435000,
@@ -1654,24 +1600,6 @@
   ],
   "retiree": null,
   "quartier": "Thillards"
- },
- "immo-facile-59443025": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 550000,
-  "surface": 105.65,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-59443025",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    550000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
  },
  "immo-facile-59449396": {
   "ville": "Le Perreux-sur-Marne",
@@ -1799,24 +1727,6 @@
   "retiree": null,
   "quartier": "Nogent Village"
  },
- "immo-facile-60635779": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 695000,
-  "surface": 130.04,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-60635779",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    695000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
- },
  "immo-facile-60809548": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 799000,
@@ -1942,42 +1852,6 @@
   ],
   "retiree": null,
   "quartier": "Centre-ville - Quais d'Argonne"
- },
- "immo-facile-61728002": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 399000,
-  "surface": 78.09,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61728002",
-  "premiere_vue": "2026-11-10",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    399000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
- },
- "immo-facile-61728008": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 469000,
-  "surface": 103,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61728008",
-  "premiere_vue": "2026-11-10",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    469000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
  },
  "immo-facile-61728054": {
   "ville": "Nogent-sur-Marne",
@@ -2320,78 +2194,6 @@
   ],
   "retiree": null,
   "quartier": "Pont de Bry"
- },
- "netty-company51692kel-appt-163143": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 695000,
-  "surface": 130,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/netty-company51692kel-appt-163143",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    695000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
- },
- "netty-company51692kel-appt-163578": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 550000,
-  "surface": 105.65,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/netty-company51692kel-appt-163578",
-  "premiere_vue": "2026-11-07",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    550000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
- },
- "netty-company51692kel-appt-163600": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 463000,
-  "surface": 90.1,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/netty-company51692kel-appt-163600",
-  "premiere_vue": "2026-11-11",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    463000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
- },
- "netty-company51692kel-appt-163612": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 585000,
-  "surface": 104.33,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/netty-company51692kel-appt-163612",
-  "premiere_vue": "2026-11-11",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    585000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
  },
  "netty-company52534xdo-appt-5172": {
   "ville": "Montreuil",
@@ -2807,24 +2609,6 @@
   "retiree": null,
   "quartier": "Nogent Village"
  },
- "iad-france-2073934": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 348000,
-  "surface": 78,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2073934",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    348000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
- },
  "immo-facile-61708733": {
   "ville": "Nogent-sur-Marne",
   "prix": 360000,
@@ -2860,24 +2644,6 @@
   ],
   "retiree": null,
   "quartier": "Plaisance"
- },
- "ag753296-558982622": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 410000,
-  "surface": 96,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ag753296-558982622",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    410000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
  },
  "century-21-202_3558_1608": {
   "ville": "Nogent-sur-Marne",
@@ -2932,42 +2698,6 @@
   ],
   "retiree": null,
   "quartier": "Les Viselets"
- },
- "iad-france-2050766": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 775000,
-  "surface": 111,
-  "chambres": 4,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2050766",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    775000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
- },
- "netty-company51105kou-appt-2581": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 799000,
-  "surface": 135,
-  "chambres": 4,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/netty-company51105kou-appt-2581",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    799000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Le Port sous La Lune"
  },
  "nestenn-1-99939742738": {
   "ville": "Montreuil",
