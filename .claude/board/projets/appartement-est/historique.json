@@ -2141,24 +2141,6 @@
   "retiree": null,
   "quartier": "Bas Montreuil - République"
  },
- "netty-company58524oty-appt-1970": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 429000,
-  "surface": 99,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/netty-company58524oty-appt-1970",
-  "premiere_vue": "2026-12-03",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    429000
-   ]
-  ],
-  "retiree": "2026-12-04",
-  "quartier": "Pont de Bry"
- },
  "netty-loger-appt-3019": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 445000,
@@ -2195,42 +2177,6 @@
   "retiree": null,
   "quartier": "Le Bois Porte de Nogent"
  },
- "hektor-annecarole94170-71237": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 315000,
-  "surface": 68.76,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/hektor-annecarole94170-71237",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    315000
-   ]
-  ],
-  "retiree": "2026-12-04",
-  "quartier": "Pont de Bry"
- },
- "netty-loger-appt-3054": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 325000,
-  "surface": 78.73,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/netty-loger-appt-3054",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    325000
-   ]
-  ],
-  "retiree": "2026-12-04",
-  "quartier": "Le Perreux-sur-Marne"
- },
  "iad-france-2061754": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 340000,
@@ -2247,24 +2193,6 @@
    ]
   ],
   "retiree": null,
-  "quartier": "Centre-ville - Quais d'Argonne"
- },
- "netty-instantimmo-appt-10730": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 355000,
-  "surface": 66.23,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10730",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    355000
-   ]
-  ],
-  "retiree": "2026-12-04",
   "quartier": "Centre-ville - Quais d'Argonne"
  },
  "laforet-immo-facile-53006757": {
