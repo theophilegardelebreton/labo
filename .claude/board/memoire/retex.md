@@ -22,3 +22,6 @@ Le Directeur général relit ce fichier au début de chaque séance `/board` et 
 - Le DG a répondu seul à des questions de suivi posées dans une conversation du conseil : toute question, même factuelle, repasse par le conseil, avec seulement l'agent ou les deux agents concernés.
 - Un contrôle final par un agent neuf et sans contexte a trouvé des contradictions entre deux livrables que les agents impliqués ne voyaient plus : le faire systématiquement avant toute remise.
 - Ne jamais écraser l'historique du tableau (échanges, débats, réflexions) d'une séance à l'autre : on ne peut plus reconstituer ce qui a été dit.
+- Tester l'accès réel à chaque source (protection anti-robots, captcha, limite de débit) dès le cadrage, avant de promettre une donnée. Si une donnée demandée est inaccessible, le dire tout de suite et proposer un navigateur humain ou un relevé suivi dans la durée.
+- Les champs structurés des annonces classent mal la nature du bien. Lire la description pour écarter les locaux commerciaux, les ventes occupées et les données manquantes avant de calculer des écarts au marché : un écart extrême est presque toujours une erreur de catégorie.
+- Transmettre au contrôleur les réponses de Théophile mot pour mot, jamais résumées : un résumé ambigu a fait croire à un critère inversé.
