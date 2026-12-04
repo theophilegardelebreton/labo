@@ -4,6 +4,6 @@
 
 Livrables : tableau https://claude.ai/artifact/EYTWYDcfmh2XKXpjBBwdC4, liste classée https://claude.ai/artifact/LgvXfQKSvaWmGwM5bBcuBb, tableau du conseil https://claude.ai/artifact/JQKvXTxatZNqVyDeRXgM54.
 
-Historique des prix : Castorus, SeLoger et Leboncoin bloquent les robots. Deux voies décidées par Théophile : le plugin Browser Use relié à son Chrome (à installer par lui), et le suivi quotidien `appartement-est/suivi.py`, lancé chaque nuit par une tâche programmée, qui tient `historique.json` et `rapport.md` sur cette branche.
+Historique des prix : Castorus, SeLoger et Leboncoin bloquent les robots. Deux voies décidées par Théophile : le plugin Browser Use relié à son Chrome (à installer par lui), et le suivi quotidien `appartement-est/suivi.py`, qui tient `historique.json` et `rapport.md` sur cette branche. La tâche programmée de chaque nuit a été supprimée le 4 décembre 2026 à la demande de Théophile : le script se lance désormais à la main.
 
 Équipe : Agent immobilier (collecte, classement), Analyste des ventes DVF, Financier (8 % de notaire dans l'ancien, 2,5 % dans le neuf, travaux 500 ou 1 200 €/m² avec 10 % d'aléas), Avocat du diable (inondation, copropriété, documents à exiger), Historien des prix, Head of Common Sense.
