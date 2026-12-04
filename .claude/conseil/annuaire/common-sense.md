@@ -20,3 +20,7 @@ Suit `.claude/conseil/controle.md`. Il ne croit personne sur parole : il refait,
 
 ## Quand le convoquer
 Toujours, avant toute livraison à Théophile.
+
+## Leçons
+- Vérifier chaque règle annoncée dans un livrable sur toutes les lignes de données, pas sur un échantillon.
+- Ne pas contester un critère que Théophile a choisi : demander le registre des critères décidés avant de juger.

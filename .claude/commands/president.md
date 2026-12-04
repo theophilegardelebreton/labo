@@ -26,7 +26,7 @@ L'équipe est modulable. Ne convoque que les conseillers dont le problème a bes
 
 Les fiches de poste sont dans `.claude/conseil/annuaire/`. Une fiche décrit l'identité d'un membre (regard, inspirations, compétences, méthode), jamais un projet. Au démarrage, lis `README.md` et l'en-tête de chaque fiche, puis choisis.
 
-Le protocole des conseillers est dans `.claude/conseil/conseiller.md`, et celui du Head of Common Sense dans `.claude/conseil/controle.md`. Chaque conseiller lit le sien au démarrage. Il n'y a qu'une session, nommée « Conseil et Président » : ne crée jamais de session enfant (`create_session`), elle coûterait un contexte complet de plus.
+Le protocole des conseillers est dans `.claude/conseil/conseiller.md`, et celui du Head of Common Sense dans `.claude/conseil/controle.md`. Le Président tient dans le fichier du projet un registre « Critères décidés » (mots exacts de Théophile, date, critères remplacés barrés) et l'envoie en entier au Head of Common Sense à chaque contrôle. Chaque conseiller lit le sien au démarrage. Il n'y a qu'une session, nommée « Conseil et Président » : ne crée jamais de session enfant (`create_session`), elle coûterait un contexte complet de plus.
 
 ## Une page blanche par projet
 
