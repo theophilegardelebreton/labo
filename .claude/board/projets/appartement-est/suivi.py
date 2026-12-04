@@ -24,7 +24,7 @@ def collect():
             d = get("https://www.bienici.com/realEstateAds.json?filters=" + urllib.parse.quote(json.dumps(f, separators=(",", ":"))))
             page = d.get("realEstateAds", [])
             for a in page:
-                if (a.get("bedroomsQuantity") or 0) < 3 or isinstance(a.get("price"), list):
+                if (a.get("bedroomsQuantity") or 0) < 3 or (a.get("surfaceArea") or 0) < 80 or isinstance(a.get("price"), list):
                     continue
                 lon = ((a.get("blurInfo") or {}).get("position") or {}).get("lon")
                 if ville == "Montreuil" and (lon is None or lon >= BAS_MONTREUIL_LON):
