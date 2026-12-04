@@ -1,11 +1,12 @@
 """Suivi quotidien des prix des annonces Bien'ici (appartements 3 chambres et plus, 800 k€ max).
 Usage : python3 suivi.py   (depuis ce dossier). Met à jour historique.json et rapport.md."""
-import json, subprocess, urllib.parse, datetime, os
+import json, subprocess, urllib.parse, datetime, os, re
 DIR = os.path.dirname(os.path.abspath(__file__))
 HIST = os.path.join(DIR, "historique.json")
 ZONES = {"Le Perreux-sur-Marne": "-108312", "Fontenay-sous-Bois": "-109366", "Vincennes": "-108346",
          "Nogent-sur-Marne": "-109361", "Montreuil": "-129423", "Saint-Maur-des-Fossés": "-50964"}
 BAS_MONTREUIL_LON = 2.435
+BORD_DE_MARNE = re.compile(r"(?:proximité immédiate|quelques pas|deux pas|2 pas|face|pieds dans l.eau|\b[12] ?min(?:utes)?)[^.]{0,15}(?:des |aux |de la )?(?:bords? de (?:la )?marne|berges|quais?)|quai d.argonne|quai de l.artois|vue (?:sur la )?marne")
 FONTENAY_QUARTIERS = {"Centre-ville", "Proche Bois de Vincennes - Rer A", "Rigollots", "Parapluies"}  # Fontenay-Village au sens de Théophile
 
 def get(url):
@@ -33,6 +34,9 @@ def collect():
                 if ville == "Saint-Maur-des-Fossés" and quartier != "Vieux-Saint-Maur":  # Saint-Maur Village
                     continue
                 if ville == "Nogent-sur-Marne" and quartier == "Le Port sous La Lune":  # bord de Marne
+                    continue
+                texte = ((a.get("title") or "") + " " + (a.get("description") or "")).lower()
+                if ville in ("Le Perreux-sur-Marne", "Nogent-sur-Marne") and BORD_DE_MARNE.search(texte):
                     continue
                 if ville == "Le Perreux-sur-Marne" and quartier == "Joncs Marins":
                     continue

@@ -1,22 +1,4 @@
 {
- "ag060811-564899942": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 429000,
-  "surface": 86,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag060811-564899942",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    429000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Centre-ville - Quais d'Argonne"
- },
  "ag340369-510665993": {
   "ville": "Nogent-sur-Marne",
   "prix": 585000,
@@ -1223,24 +1205,6 @@
   "retiree": null,
   "quartier": "Centre-ville - Quais d'Argonne"
  },
- "guy-hoquet-18-GT0188-3514": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 500000,
-  "surface": 107.1,
-  "chambres": 4,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0188-3514",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    500000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Centre-ville - Quais d'Argonne"
- },
  "guy-hoquet-18-GT0188-V1782": {
   "ville": "Le Perreux-sur-Marne",
   "prix": 340000,
@@ -1655,24 +1619,6 @@
   "retiree": null,
   "quartier": "Le Bois Porte de Nogent"
  },
- "immo-facile-60492189": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 419000,
-  "surface": 101.36,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-60492189",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    419000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Pont de Bry"
- },
  "immo-facile-60559115": {
   "ville": "Nogent-sur-Marne",
   "prix": 595000,
@@ -1834,24 +1780,6 @@
   ],
   "retiree": null,
   "quartier": "Plaisance"
- },
- "immo-facile-61708463": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 340000,
-  "surface": 79.5,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/immo-facile-61708463",
-  "premiere_vue": "2026-11-09",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    340000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "immo-facile-61728054": {
   "ville": "Nogent-sur-Marne",
@@ -2228,7 +2156,7 @@
     429000
    ]
   ],
-  "retiree": null,
+  "retiree": "2026-12-04",
   "quartier": "Pont de Bry"
  },
  "netty-loger-appt-3019": {
@@ -2244,24 +2172,6 @@
    [
     "2026-12-04",
     445000
-   ]
-  ],
-  "retiree": null,
-  "quartier": "Centre-ville - Quais d'Argonne"
- },
- "safti-1-1578725": {
-  "ville": "Le Perreux-sur-Marne",
-  "prix": 550000,
-  "surface": 86,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/safti-1-1578725",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    550000
    ]
   ],
   "retiree": null,
@@ -2300,7 +2210,7 @@
     315000
    ]
   ],
-  "retiree": null,
+  "retiree": "2026-12-04",
   "quartier": "Pont de Bry"
  },
  "netty-loger-appt-3054": {
@@ -2318,7 +2228,7 @@
     325000
    ]
   ],
-  "retiree": null,
+  "retiree": "2026-12-04",
   "quartier": "Le Perreux-sur-Marne"
  },
  "iad-france-2061754": {
@@ -2354,7 +2264,7 @@
     355000
    ]
   ],
-  "retiree": null,
+  "retiree": "2026-12-04",
   "quartier": "Centre-ville - Quais d'Argonne"
  },
  "laforet-immo-facile-53006757": {
