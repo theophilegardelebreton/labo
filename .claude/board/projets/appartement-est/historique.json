@@ -14,24 +14,8 @@
     429000
    ]
   ],
-  "retiree": null
- },
- "ag340369-489672221": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 689000,
-  "surface": 113,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/ag340369-489672221",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    689000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "ag340369-510665993": {
   "ville": "Nogent-sur-Marne",
@@ -48,7 +32,8 @@
     585000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Nogent Village"
  },
  "ag340369-562977464": {
   "ville": "Vincennes",
@@ -65,7 +50,8 @@
     795000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Est"
  },
  "ag440414-549296345": {
   "ville": "Saint-Maur-des-Fossés",
@@ -82,7 +68,8 @@
     479000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": null
  },
  "ag750129-550814459": {
   "ville": "Vincennes",
@@ -99,7 +86,8 @@
     745000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Ouest"
  },
  "ag750129-561053606": {
   "ville": "Saint-Maur-des-Fossés",
@@ -116,7 +104,8 @@
     717000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Saint-Maur-Créteil"
  },
  "ag753296-560955881": {
   "ville": "Saint-Maur-des-Fossés",
@@ -133,7 +122,8 @@
     450000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "ag755815-552906140": {
   "ville": "Montreuil",
@@ -150,7 +140,8 @@
     525000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - Bobillot"
  },
  "ag755942-561810089": {
   "ville": "Saint-Maur-des-Fossés",
@@ -167,24 +158,8 @@
     560000
    ]
   ],
-  "retiree": null
- },
- "ag756444-531195566": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 645000,
-  "surface": 150,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/ag756444-531195566",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    645000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "ag756444-536903591": {
   "ville": "Montreuil",
@@ -201,24 +176,8 @@
     595000
    ]
   ],
-  "retiree": null
- },
- "ag756444-554164655": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 413000,
-  "surface": 94,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/ag756444-554164655",
-  "premiere_vue": "2026-10-14",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    413000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - Bobillot"
  },
  "ag756444-556563167": {
   "ville": "Montreuil",
@@ -235,7 +194,8 @@
     639000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - République"
  },
  "ag756444-556564673": {
   "ville": "Vincennes",
@@ -252,7 +212,8 @@
     639000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Ouest"
  },
  "ag756444-558059675": {
   "ville": "Montreuil",
@@ -269,7 +230,8 @@
     745000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - République"
  },
  "ag756444-559569428": {
   "ville": "Vincennes",
@@ -286,7 +248,8 @@
     745000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Ouest"
  },
  "ag756444-560722775": {
   "ville": "Vincennes",
@@ -303,7 +266,8 @@
     328000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Est"
  },
  "ag757026-562203416": {
   "ville": "Le Perreux-sur-Marne",
@@ -320,7 +284,8 @@
     521375
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Perreux-sur-Marne"
  },
  "ag757907-554576039": {
   "ville": "Montreuil",
@@ -337,7 +302,8 @@
     600000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - Bobillot"
  },
  "ag923348-547537793": {
   "ville": "Le Perreux-sur-Marne",
@@ -354,7 +320,8 @@
     446000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "ag923348-562892141": {
   "ville": "Le Perreux-sur-Marne",
@@ -371,7 +338,8 @@
     446000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "ag923482-553644269": {
   "ville": "Montreuil",
@@ -388,7 +356,8 @@
     399000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - République"
  },
  "ag940158-558591425": {
   "ville": "Saint-Maur-des-Fossés",
@@ -405,7 +374,8 @@
     377000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "ag942319-502947971": {
   "ville": "Saint-Maur-des-Fossés",
@@ -422,7 +392,8 @@
     375000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Parc de Saint-Maur"
  },
  "ag942319-528393602": {
   "ville": "Saint-Maur-des-Fossés",
@@ -439,7 +410,8 @@
     595000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "ag942319-544042937": {
   "ville": "Montreuil",
@@ -456,7 +428,8 @@
     720000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - République"
  },
  "ag942319-561520034": {
   "ville": "Saint-Maur-des-Fossés",
@@ -473,7 +446,8 @@
     499000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "ag942319-564358964": {
   "ville": "Saint-Maur-des-Fossés",
@@ -490,7 +464,8 @@
     375000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "ag942319-564358994": {
   "ville": "Saint-Maur-des-Fossés",
@@ -507,7 +482,8 @@
     595000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Parc de Saint-Maur"
  },
  "ag942319-564359078": {
   "ville": "Saint-Maur-des-Fossés",
@@ -524,7 +500,8 @@
     499000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Saint-Maur-des-Fossés"
  },
  "ag942538-501867647": {
   "ville": "Saint-Maur-des-Fossés",
@@ -541,7 +518,8 @@
     455000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "ag942538-545184179": {
   "ville": "Saint-Maur-des-Fossés",
@@ -558,7 +536,8 @@
     620000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "ag942538-550530836": {
   "ville": "Saint-Maur-des-Fossés",
@@ -575,7 +554,8 @@
     435000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "ag942538-553029836": {
   "ville": "Saint-Maur-des-Fossés",
@@ -592,7 +572,8 @@
     395000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "ag942538-553208951": {
   "ville": "Saint-Maur-des-Fossés",
@@ -609,7 +590,8 @@
     640000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "ag942542-523825631": {
   "ville": "Saint-Maur-des-Fossés",
@@ -626,7 +608,8 @@
     275000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "ag942542-553033640": {
   "ville": "Le Perreux-sur-Marne",
@@ -643,7 +626,8 @@
     499000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "ag942763-549899873": {
   "ville": "Nogent-sur-Marne",
@@ -660,7 +644,8 @@
     399000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "ag942763-561238214": {
   "ville": "Saint-Maur-des-Fossés",
@@ -677,7 +662,8 @@
     750000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "ag942763-563607095": {
   "ville": "Le Perreux-sur-Marne",
@@ -694,7 +680,8 @@
     499000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Joncs Marins"
  },
  "ag943091-521235278": {
   "ville": "Saint-Maur-des-Fossés",
@@ -711,7 +698,8 @@
     600000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "ag943091-521235287": {
   "ville": "Saint-Maur-des-Fossés",
@@ -728,7 +716,8 @@
     690000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "ag943091-521235302": {
   "ville": "Saint-Maur-des-Fossés",
@@ -745,7 +734,8 @@
     600000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "ag943091-522412520": {
   "ville": "Saint-Maur-des-Fossés",
@@ -762,7 +752,8 @@
     660000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "ag943091-523626986": {
   "ville": "Le Perreux-sur-Marne",
@@ -779,7 +770,8 @@
     579000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "ag943091-523626995": {
   "ville": "Le Perreux-sur-Marne",
@@ -796,7 +788,8 @@
     622000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "ag943091-523627013": {
   "ville": "Le Perreux-sur-Marne",
@@ -813,7 +806,8 @@
     627000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "ag943091-523642931": {
   "ville": "Le Perreux-sur-Marne",
@@ -830,7 +824,8 @@
     549600
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "ag943091-523642949": {
   "ville": "Le Perreux-sur-Marne",
@@ -847,7 +842,8 @@
     532100
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "ag943091-523642955": {
   "ville": "Le Perreux-sur-Marne",
@@ -864,7 +860,8 @@
     542100
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "ag943091-525341684": {
   "ville": "Saint-Maur-des-Fossés",
@@ -881,7 +878,8 @@
     695000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Saint-Maur-Créteil"
  },
  "ag943091-555236327": {
   "ville": "Le Perreux-sur-Marne",
@@ -898,7 +896,8 @@
     630000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "ag943091-555247067": {
   "ville": "Le Perreux-sur-Marne",
@@ -915,7 +914,8 @@
     705000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "ag943091-563409890": {
   "ville": "Saint-Maur-des-Fossés",
@@ -932,7 +932,8 @@
     739000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "ag943161-549917564": {
   "ville": "Saint-Maur-des-Fossés",
@@ -949,7 +950,8 @@
     646875
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "ag943161-549917567": {
   "ville": "Nogent-sur-Marne",
@@ -966,7 +968,8 @@
     291200
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Plaisance"
  },
  "ag943161-552103817": {
   "ville": "Nogent-sur-Marne",
@@ -983,7 +986,8 @@
     291200
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Plaisance"
  },
  "apimo-85388570": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1000,7 +1004,8 @@
     590000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Saint-Maur-des-Fossés"
  },
  "apimo-85954252": {
   "ville": "Nogent-sur-Marne",
@@ -1017,7 +1022,8 @@
     630000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Beauté Baltard"
  },
  "apimo-86110388": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1034,7 +1040,8 @@
     532000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "apimo-86110439": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1051,7 +1058,8 @@
     532000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "apimo-86679171": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1068,7 +1076,8 @@
     525000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "apimo-86891245": {
   "ville": "Nogent-sur-Marne",
@@ -1085,7 +1094,8 @@
     379000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Plaisance"
  },
  "apimo-86925791": {
   "ville": "Nogent-sur-Marne",
@@ -1102,7 +1112,8 @@
     520000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Viselets"
  },
  "apimo-87088228": {
   "ville": "Vincennes",
@@ -1119,7 +1130,8 @@
     795000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Est"
  },
  "apimo-87115381": {
   "ville": "Vincennes",
@@ -1136,7 +1148,8 @@
     780000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre Nord"
  },
  "apimo-87164735": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1153,7 +1166,8 @@
     498000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Varenne"
  },
  "apimo-87164912": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1170,7 +1184,8 @@
     535000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "apimo-87194715": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1187,7 +1202,8 @@
     399000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "apimo-87349121": {
   "ville": "Vincennes",
@@ -1204,7 +1220,8 @@
     520000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vincennes"
  },
  "apimo-87355362": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1221,7 +1238,8 @@
     695000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Champignol"
  },
  "apimo-87355364": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1238,7 +1256,8 @@
     695000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Champignol"
  },
  "apimo-87411521": {
   "ville": "Le Perreux-sur-Marne",
@@ -1255,7 +1274,8 @@
     429000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "apimo-87432184": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1272,7 +1292,8 @@
     500000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Parc de Saint-Maur"
  },
  "apimo-87517274": {
   "ville": "Vincennes",
@@ -1289,7 +1310,8 @@
     780000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre Nord"
  },
  "apimo-87530799": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1306,7 +1328,8 @@
     595000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Varenne"
  },
  "apimo-87542583": {
   "ville": "Vincennes",
@@ -1323,7 +1346,8 @@
     750000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Ouest"
  },
  "apimo-87547771": {
   "ville": "Vincennes",
@@ -1340,7 +1364,8 @@
     628000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Est"
  },
  "apimo-87579278": {
   "ville": "Vincennes",
@@ -1357,7 +1382,8 @@
     795000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Est"
  },
  "apimo-87594247": {
   "ville": "Vincennes",
@@ -1374,7 +1400,8 @@
     628000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Est"
  },
  "apimo-87637519": {
   "ville": "Le Perreux-sur-Marne",
@@ -1391,7 +1418,8 @@
     714000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "apimo-87665420": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1408,7 +1436,8 @@
     595000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Varenne"
  },
  "apimo-87665785": {
   "ville": "Montreuil",
@@ -1425,24 +1454,8 @@
     678000
    ]
   ],
-  "retiree": null
- },
- "apimo-87672744": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 648000,
-  "surface": 93,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/apimo-87672744",
-  "premiere_vue": "2026-12-02",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    648000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - Bobillot"
  },
  "apimo-87677304": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1459,75 +1472,8 @@
     719000
    ]
   ],
-  "retiree": null
- },
- "century-21-202_2637_30075": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 259000,
-  "surface": 82.57,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_2637_30075",
-  "premiere_vue": "2026-11-06",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    259000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_3219_10094": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 410000,
-  "surface": 72,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_3219_10094",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    410000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_3219_10235": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 399000,
-  "surface": 75.43,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_3219_10235",
-  "premiere_vue": "2026-10-28",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    399000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_3219_9504": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 756000,
-  "surface": 115,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_3219_9504",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    756000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "century-21-202_3300_1558": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1544,7 +1490,8 @@
     395000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "century-21-202_3300_1793": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1561,7 +1508,8 @@
     480000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "century-21-202_3300_1900": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1578,7 +1526,8 @@
     659000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Varenne"
  },
  "century-21-202_3300_2047": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1595,7 +1544,8 @@
     520000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "century-21-202_3300_2073": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1612,7 +1562,8 @@
     350000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "century-21-202_3301_921": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1629,7 +1580,8 @@
     525000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Saint-Maur-Créteil"
  },
  "century-21-202_3558_1637": {
   "ville": "Nogent-sur-Marne",
@@ -1646,7 +1598,8 @@
     799000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Nogent Village"
  },
  "century-21-202_3558_1638": {
   "ville": "Nogent-sur-Marne",
@@ -1663,7 +1616,8 @@
     536000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Nogent Village"
  },
  "century-21-202_3558_1657": {
   "ville": "Nogent-sur-Marne",
@@ -1680,7 +1634,8 @@
     589000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Viselets"
  },
  "century-21-202_3887_30": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1697,7 +1652,8 @@
     330000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "dr-house-immo-1-1141234": {
   "ville": "Nogent-sur-Marne",
@@ -1714,24 +1670,8 @@
     415000
    ]
   ],
-  "retiree": null
- },
- "era-2-57252388": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 740000,
-  "surface": 91.28,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/era-2-57252388",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    740000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "era-2-60832854": {
   "ville": "Vincennes",
@@ -1748,58 +1688,8 @@
     628000
    ]
   ],
-  "retiree": null
- },
- "era-2-61561787": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 756000,
-  "surface": 115.84,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/era-2-61561787",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    756000
-   ]
-  ],
-  "retiree": null
- },
- "era-2-61628533": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 650000,
-  "surface": 78,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/era-2-61628533",
-  "premiere_vue": "2026-10-10",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    650000
-   ]
-  ],
-  "retiree": null
- },
- "era-2-61776030": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 390000,
-  "surface": 74,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/era-2-61776030",
-  "premiere_vue": "2026-11-21",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    390000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Est"
  },
  "gedeon-31163814": {
   "ville": "Le Perreux-sur-Marne",
@@ -1816,7 +1706,8 @@
     571000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Perreux-sur-Marne"
  },
  "gedeon-32506418": {
   "ville": "Nogent-sur-Marne",
@@ -1833,7 +1724,8 @@
     715825
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Beauté Baltard"
  },
  "gedeon-33548628": {
   "ville": "Nogent-sur-Marne",
@@ -1850,7 +1742,8 @@
     435000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Nogent Village"
  },
  "gedeon-34086701": {
   "ville": "Saint-Maur-des-Fossés",
@@ -1867,7 +1760,8 @@
     315000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
  },
  "gedeon-34261221": {
   "ville": "Nogent-sur-Marne",
@@ -1884,24 +1778,8 @@
     420450
    ]
   ],
-  "retiree": null
- },
- "gedeon-34286680": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 406000,
-  "surface": 81,
-  "chambres": 3,
-  "ascenseur": null,
-  "url": "https://www.bienici.com/annonce/gedeon-34286680",
-  "premiere_vue": "2026-11-29",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    406000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Plaisance"
  },
  "gedeon-34287890": {
   "ville": "Le Perreux-sur-Marne",
@@ -1918,7 +1796,8 @@
     539700
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "gedeon-34287894": {
   "ville": "Le Perreux-sur-Marne",
@@ -1935,7 +1814,8 @@
     532200
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "gedeon-34287897": {
   "ville": "Le Perreux-sur-Marne",
@@ -1952,7 +1832,8 @@
     522200
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "gedeon-34287912": {
   "ville": "Le Perreux-sur-Marne",
@@ -1969,7 +1850,8 @@
     622000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "gedeon-34287914": {
   "ville": "Le Perreux-sur-Marne",
@@ -1986,7 +1868,8 @@
     579000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "gedeon-34287917": {
   "ville": "Le Perreux-sur-Marne",
@@ -2003,7 +1886,8 @@
     627000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "gedeon-34303470": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2020,7 +1904,8 @@
     770000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Saint-Maur-Créteil"
  },
  "guy-hoquet-18-GT0188-2458": {
   "ville": "Le Perreux-sur-Marne",
@@ -2037,7 +1922,8 @@
     445000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "guy-hoquet-18-GT0188-3514": {
   "ville": "Le Perreux-sur-Marne",
@@ -2054,7 +1940,8 @@
     500000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "guy-hoquet-18-GT0188-V1782": {
   "ville": "Le Perreux-sur-Marne",
@@ -2071,7 +1958,8 @@
     340000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "guy-hoquet-18-GT0188-V1786-GPPC-RDC": {
   "ville": "Le Perreux-sur-Marne",
@@ -2088,7 +1976,8 @@
     450000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "guy-hoquet-18-GT0188-V1798-4P-FOCH": {
   "ville": "Le Perreux-sur-Marne",
@@ -2105,7 +1994,8 @@
     315000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "guy-hoquet-18-GT0188-V1802-4P-3CH": {
   "ville": "Le Perreux-sur-Marne",
@@ -2122,58 +2012,8 @@
     299000
    ]
   ],
-  "retiree": null
- },
- "hektor-11_EXPERTIMO22-167784": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 480000,
-  "surface": 84.76,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/hektor-11_EXPERTIMO22-167784",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    480000
-   ]
-  ],
-  "retiree": null
- },
- "hektor-SIAMO94300-1084": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 540000,
-  "surface": 122.12,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/hektor-SIAMO94300-1084",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    540000
-   ]
-  ],
-  "retiree": null
- },
- "hektor-SIAMO94300-1192": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 595000,
-  "surface": 96.4,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/hektor-SIAMO94300-1192",
-  "premiere_vue": "2026-12-02",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    595000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Joncs Marins"
  },
  "hektor-agencerasle-4910": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2190,7 +2030,8 @@
     361000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "hektor-asster75-67608": {
   "ville": "Le Perreux-sur-Marne",
@@ -2207,7 +2048,8 @@
     595000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Prairie de Nogent - Parclairs"
  },
  "hektor-bkimmobilier11-309": {
   "ville": "Montreuil",
@@ -2224,7 +2066,8 @@
     528000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - Bobillot"
  },
  "hektor-hetbeimmobilier-3462": {
   "ville": "Nogent-sur-Marne",
@@ -2241,7 +2084,8 @@
     284000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Plaisance"
  },
  "hektor-hetbeimmobilier-3560": {
   "ville": "Le Perreux-sur-Marne",
@@ -2258,7 +2102,8 @@
     284000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "hektor-immospid94170-1385": {
   "ville": "Nogent-sur-Marne",
@@ -2275,7 +2120,8 @@
     606100
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Bois Porte de Nogent"
  },
  "hektor-kingimmobilier-2338": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2292,7 +2138,8 @@
     540000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "hektor-majimmo94-2176": {
   "ville": "Le Perreux-sur-Marne",
@@ -2309,7 +2156,8 @@
     690000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "hektor-majimmo94-2183": {
   "ville": "Le Perreux-sur-Marne",
@@ -2326,7 +2174,8 @@
     493000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "hektor-parlonsimmo1-5946": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2343,7 +2192,8 @@
     650000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Varenne"
  },
  "hektor-parlonsimmo1-6866": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2360,7 +2210,8 @@
     635000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Saint-Maur-Créteil"
  },
  "hektor-partenaireresid-1261": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2377,7 +2228,8 @@
     700000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Parc de Saint-Maur"
  },
  "hektor-sia-immo-2431": {
   "ville": "Vincennes",
@@ -2394,7 +2246,8 @@
     648000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Ouest"
  },
  "iad-france-1886481": {
   "ville": "Le Perreux-sur-Marne",
@@ -2411,24 +2264,8 @@
     549500
    ]
   ],
-  "retiree": null
- },
- "iad-france-1921196": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 695000,
-  "surface": 113,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/iad-france-1921196",
-  "premiere_vue": "2026-11-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    695000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "iad-france-2014310": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2445,24 +2282,8 @@
     275000
    ]
   ],
-  "retiree": null
- },
- "iad-france-2031957": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 589000,
-  "surface": 125,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/iad-france-2031957",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    589000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "iad-france-2053228": {
   "ville": "Le Perreux-sur-Marne",
@@ -2479,7 +2300,8 @@
     594000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "iad-france-2056137": {
   "ville": "Le Perreux-sur-Marne",
@@ -2496,7 +2318,8 @@
     595000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "iad-france-2060497": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2513,7 +2336,8 @@
     759000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "iad-france-2060752": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2530,7 +2354,8 @@
     520000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "iad-france-2098465": {
   "ville": "Le Perreux-sur-Marne",
@@ -2547,7 +2372,8 @@
     799000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "iad-france-2108532": {
   "ville": "Nogent-sur-Marne",
@@ -2564,7 +2390,8 @@
     463000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "iad-france-2111056": {
   "ville": "Le Perreux-sur-Marne",
@@ -2581,24 +2408,8 @@
     435000
    ]
   ],
-  "retiree": null
- },
- "iad-france-2114522": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 585000,
-  "surface": 116,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/iad-france-2114522",
-  "premiere_vue": "2026-11-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    585000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "iad-france-2139733": {
   "ville": "Nogent-sur-Marne",
@@ -2615,7 +2426,8 @@
     650000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Nogent Village"
  },
  "iad-france-2161795": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2632,7 +2444,8 @@
     559900
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Varenne"
  },
  "ifsp6a-5146357": {
   "ville": "Nogent-sur-Marne",
@@ -2649,7 +2462,8 @@
     715000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Beauté Baltard"
  },
  "ifsp6a-5498634": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2666,24 +2480,8 @@
     419000
    ]
   ],
-  "retiree": null
- },
- "immo-facile-57762714": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 399000,
-  "surface": 82,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-57762714",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    399000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Varenne"
  },
  "immo-facile-59097332": {
   "ville": "Le Perreux-sur-Marne",
@@ -2700,7 +2498,8 @@
     749000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "immo-facile-59244877": {
   "ville": "Le Perreux-sur-Marne",
@@ -2717,7 +2516,8 @@
     585000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "immo-facile-59316612": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2734,7 +2534,8 @@
     525000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "immo-facile-59392890": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2751,7 +2552,8 @@
     698000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Champignol"
  },
  "immo-facile-59443025": {
   "ville": "Nogent-sur-Marne",
@@ -2768,7 +2570,8 @@
     550000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "immo-facile-59449396": {
   "ville": "Le Perreux-sur-Marne",
@@ -2785,7 +2588,8 @@
     594000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "immo-facile-59452950": {
   "ville": "Nogent-sur-Marne",
@@ -2802,7 +2606,8 @@
     799000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Nogent Village"
  },
  "immo-facile-59825301": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2819,7 +2624,8 @@
     379000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Pie"
  },
  "immo-facile-59846465": {
   "ville": "Nogent-sur-Marne",
@@ -2836,24 +2642,8 @@
     749000
    ]
   ],
-  "retiree": null
- },
- "immo-facile-60005604": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 734000,
-  "surface": 113.36,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-60005604",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    734000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Bois Porte de Nogent"
  },
  "immo-facile-60492189": {
   "ville": "Le Perreux-sur-Marne",
@@ -2870,7 +2660,8 @@
     419000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "immo-facile-60552236": {
   "ville": "Saint-Maur-des-Fossés",
@@ -2887,7 +2678,8 @@
     470000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "immo-facile-60559115": {
   "ville": "Nogent-sur-Marne",
@@ -2904,7 +2696,8 @@
     595000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Viselets"
  },
  "immo-facile-60635747": {
   "ville": "Nogent-sur-Marne",
@@ -2921,7 +2714,8 @@
     485000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Plaisance"
  },
  "immo-facile-60635772": {
   "ville": "Nogent-sur-Marne",
@@ -2938,7 +2732,8 @@
     649000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Nogent Village"
  },
  "immo-facile-60635779": {
   "ville": "Nogent-sur-Marne",
@@ -2955,24 +2750,8 @@
     695000
    ]
   ],
-  "retiree": null
- },
- "immo-facile-60675517": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 599000,
-  "surface": 84.05,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-60675517",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    599000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "immo-facile-60809548": {
   "ville": "Le Perreux-sur-Marne",
@@ -2989,7 +2768,8 @@
     799000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "immo-facile-61191609": {
   "ville": "Nogent-sur-Marne",
@@ -3006,7 +2786,8 @@
     599000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Viselets"
  },
  "immo-facile-61281045": {
   "ville": "Le Perreux-sur-Marne",
@@ -3023,24 +2804,8 @@
     645000
    ]
   ],
-  "retiree": null
- },
- "immo-facile-61356749": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 410000,
-  "surface": 71.8,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61356749",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    410000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "immo-facile-61440958": {
   "ville": "Le Perreux-sur-Marne",
@@ -3057,7 +2822,8 @@
     435000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "immo-facile-61456365": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3074,7 +2840,8 @@
     436000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "immo-facile-61473577": {
   "ville": "Nogent-sur-Marne",
@@ -3091,7 +2858,8 @@
     399000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Plaisance"
  },
  "immo-facile-61508569": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3108,7 +2876,8 @@
     646875
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "immo-facile-61636298": {
   "ville": "Nogent-sur-Marne",
@@ -3125,75 +2894,8 @@
     415000
    ]
   ],
-  "retiree": null
- },
- "immo-facile-61665879": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 253000,
-  "surface": 77,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61665879",
-  "premiere_vue": "2026-10-22",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    253000
-   ]
-  ],
-  "retiree": null
- },
- "immo-facile-61666562": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 399000,
-  "surface": 75,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61666562",
-  "premiere_vue": "2026-10-22",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    399000
-   ]
-  ],
-  "retiree": null
- },
- "immo-facile-61688074": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 649000,
-  "surface": 105,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61688074",
-  "premiere_vue": "2026-10-29",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    649000
-   ]
-  ],
-  "retiree": null
- },
- "immo-facile-61697085": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 449000,
-  "surface": 87,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61697085",
-  "premiere_vue": "2026-11-02",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    449000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Plaisance"
  },
  "immo-facile-61708463": {
   "ville": "Le Perreux-sur-Marne",
@@ -3210,7 +2912,8 @@
     340000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "immo-facile-61723139": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3227,24 +2930,8 @@
     635000
    ]
   ],
-  "retiree": null
- },
- "immo-facile-61725908": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 484000,
-  "surface": 90,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61725908",
-  "premiere_vue": "2026-11-09",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    484000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Parc de Saint-Maur"
  },
  "immo-facile-61728002": {
   "ville": "Nogent-sur-Marne",
@@ -3261,7 +2948,8 @@
     399000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "immo-facile-61728008": {
   "ville": "Nogent-sur-Marne",
@@ -3278,7 +2966,8 @@
     469000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "immo-facile-61728054": {
   "ville": "Nogent-sur-Marne",
@@ -3295,24 +2984,8 @@
     799000
    ]
   ],
-  "retiree": null
- },
- "immo-facile-61744679": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 410000,
-  "surface": 72,
-  "chambres": 3,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/immo-facile-61744679",
-  "premiere_vue": "2026-11-16",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    410000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Beauté Baltard"
  },
  "immo-facile-61804987": {
   "ville": "Nogent-sur-Marne",
@@ -3329,7 +3002,8 @@
     384000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Nogent Village"
  },
  "immo-facile-61830054": {
   "ville": "Montreuil",
@@ -3346,7 +3020,8 @@
     745000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - République"
  },
  "ladresse-1-adresse-14252605": {
   "ville": "Nogent-sur-Marne",
@@ -3363,7 +3038,8 @@
     595000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Viselets"
  },
  "ladresse-1-adresse-14301065": {
   "ville": "Nogent-sur-Marne",
@@ -3380,7 +3056,8 @@
     715000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Beauté Baltard"
  },
  "ladresse-1-adresse-14368270": {
   "ville": "Nogent-sur-Marne",
@@ -3397,7 +3074,8 @@
     472500
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Viselets"
  },
  "ladresse-1-adresse-14444874": {
   "ville": "Nogent-sur-Marne",
@@ -3414,7 +3092,8 @@
     599000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Bois Porte de Nogent"
  },
  "ladresse-1-adresse-14664168": {
   "ville": "Nogent-sur-Marne",
@@ -3431,7 +3110,8 @@
     755000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Nogent Village"
  },
  "laforet-immo-facile-22728298": {
   "ville": "Nogent-sur-Marne",
@@ -3448,7 +3128,8 @@
     399000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Plaisance"
  },
  "laforet-immo-facile-52334260": {
   "ville": "Le Perreux-sur-Marne",
@@ -3465,7 +3146,8 @@
     629000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "laforet-immo-facile-52373710": {
   "ville": "Le Perreux-sur-Marne",
@@ -3482,7 +3164,8 @@
     385000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "laforet-immo-facile-52608977": {
   "ville": "Le Perreux-sur-Marne",
@@ -3499,7 +3182,8 @@
     650000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "laforet-immo-facile-52642330": {
   "ville": "Nogent-sur-Marne",
@@ -3516,7 +3200,8 @@
     599000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Viselets"
  },
  "laforet-immo-facile-52687925": {
   "ville": "Nogent-sur-Marne",
@@ -3533,7 +3218,8 @@
     670000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Bois Porte de Nogent"
  },
  "laforet-immo-facile-52934354": {
   "ville": "Le Perreux-sur-Marne",
@@ -3550,7 +3236,8 @@
     683000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Prairie de Nogent - Parclairs"
  },
  "laforet-immo-facile-52981599": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3567,7 +3254,8 @@
     395000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "laforet-immo-facile-52997479": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3584,7 +3272,8 @@
     525000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "laforet-immo-facile-53000690": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3601,7 +3290,8 @@
     279000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Pie"
  },
  "laforet-immo-facile-53046465": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3618,7 +3308,8 @@
     390000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "laforet-immo-facile-53047408": {
   "ville": "Le Perreux-sur-Marne",
@@ -3635,7 +3326,8 @@
     682500
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "legget-PRO3HKHEMPRM": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3652,7 +3344,8 @@
     665000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Varenne"
  },
  "megagence-1-211085": {
   "ville": "Le Perreux-sur-Marne",
@@ -3669,7 +3362,8 @@
     429000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "nestenn-1-99939580502": {
   "ville": "Le Perreux-sur-Marne",
@@ -3686,7 +3380,8 @@
     279000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Joncs Marins"
  },
  "netty-company51692kel-appt-160094": {
   "ville": "Le Perreux-sur-Marne",
@@ -3703,7 +3398,8 @@
     555000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Prairie de Nogent - Parclairs"
  },
  "netty-company51692kel-appt-160923": {
   "ville": "Le Perreux-sur-Marne",
@@ -3720,7 +3416,8 @@
     499000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "netty-company51692kel-appt-163143": {
   "ville": "Nogent-sur-Marne",
@@ -3737,7 +3434,8 @@
     695000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "netty-company51692kel-appt-163578": {
   "ville": "Nogent-sur-Marne",
@@ -3754,7 +3452,8 @@
     550000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "netty-company51692kel-appt-163600": {
   "ville": "Nogent-sur-Marne",
@@ -3771,7 +3470,8 @@
     463000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "netty-company51692kel-appt-163612": {
   "ville": "Nogent-sur-Marne",
@@ -3788,7 +3488,8 @@
     585000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
  },
  "netty-company52534xdo-appt-5172": {
   "ville": "Montreuil",
@@ -3805,7 +3506,8 @@
     350000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Bas Montreuil - République"
  },
  "netty-company58524oty-appt-1970": {
   "ville": "Le Perreux-sur-Marne",
@@ -3822,7 +3524,8 @@
     429000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "netty-haas-appt-2636": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3839,7 +3542,8 @@
     620000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "netty-loger-appt-3019": {
   "ville": "Le Perreux-sur-Marne",
@@ -3856,7 +3560,8 @@
     445000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "netty-objois-appt-2547": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3873,7 +3578,8 @@
     630000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Saint-Maur-des-Fossés"
  },
  "realty-cxoqtyv2vfb2zdk3ockuems424": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3890,7 +3596,8 @@
     540000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "realty-xf74nrvlfrafdmq6lcu3xmc5wi": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3907,7 +3614,8 @@
     270000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "safti-1-1578725": {
   "ville": "Le Perreux-sur-Marne",
@@ -3924,7 +3632,8 @@
     550000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "safti-1-1648613": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3941,24 +3650,8 @@
     465000
    ]
   ],
-  "retiree": null
- },
- "safti-1-1668608": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 260000,
-  "surface": 99,
-  "chambres": 4,
-  "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/safti-1-1668608",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    260000
-   ]
-  ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "safti-1-1704033": {
   "ville": "Nogent-sur-Marne",
@@ -3975,7 +3668,8 @@
     599000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Bois Porte de Nogent"
  },
  "safti-1-1712528": {
   "ville": "Saint-Maur-des-Fossés",
@@ -3992,7 +3686,8 @@
     395000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Les Mûriers"
  },
  "safti-1-1722921": {
   "ville": "Saint-Maur-des-Fossés",
@@ -4009,7 +3704,8 @@
     435000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "safti-1-1732689": {
   "ville": "Saint-Maur-des-Fossés",
@@ -4026,7 +3722,8 @@
     375000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "La Pie"
  },
  "safti-1-1748980": {
   "ville": "Saint-Maur-des-Fossés",
@@ -4043,7 +3740,8 @@
     510000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Parc de Saint-Maur"
  },
  "immo-facile-61068438": {
   "ville": "Le Perreux-sur-Marne",
@@ -4060,7 +3758,8 @@
     291000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Joncs Marins"
  },
  "ag942571-563229215": {
   "ville": "Le Perreux-sur-Marne",
@@ -4077,7 +3776,8 @@
     294000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Joncs Marins"
  },
  "ag942480-548662547": {
   "ville": "Le Perreux-sur-Marne",
@@ -4094,7 +3794,8 @@
     295000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Joncs Marins"
  },
  "hektor-annecarole94170-71237": {
   "ville": "Le Perreux-sur-Marne",
@@ -4111,7 +3812,8 @@
     315000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "netty-loger-appt-3054": {
   "ville": "Le Perreux-sur-Marne",
@@ -4128,7 +3830,8 @@
     325000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Le Perreux-sur-Marne"
  },
  "iad-france-2061754": {
   "ville": "Le Perreux-sur-Marne",
@@ -4145,7 +3848,8 @@
     340000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "netty-instantimmo-appt-10730": {
   "ville": "Le Perreux-sur-Marne",
@@ -4162,7 +3866,8 @@
     355000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "laforet-immo-facile-53006757": {
   "ville": "Le Perreux-sur-Marne",
@@ -4179,7 +3884,8 @@
     355000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "iad-france-2114834": {
   "ville": "Le Perreux-sur-Marne",
@@ -4196,7 +3902,8 @@
     370000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Prairie de Nogent - Parclairs"
  },
  "ag571045-548063375": {
   "ville": "Le Perreux-sur-Marne",
@@ -4213,7 +3920,8 @@
     383722
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "hektor-annecarole94170-72556": {
   "ville": "Le Perreux-sur-Marne",
@@ -4230,7 +3938,8 @@
     398000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "century-21-202_3558_1639": {
   "ville": "Le Perreux-sur-Marne",
@@ -4247,7 +3956,8 @@
     469000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "ag571045-548039633": {
   "ville": "Le Perreux-sur-Marne",
@@ -4264,7 +3974,8 @@
     469900
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Thillards"
  },
  "megagence-1-211404": {
   "ville": "Le Perreux-sur-Marne",
@@ -4281,7 +3992,8 @@
     485000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Pont de Bry"
  },
  "ag942571-557604611": {
   "ville": "Le Perreux-sur-Marne",
@@ -4298,7 +4010,8 @@
     509000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Centre-ville - Quais d'Argonne"
  },
  "century-21-202_3558_1552": {
   "ville": "Le Perreux-sur-Marne",
@@ -4315,44 +4028,714 @@
     615000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Prairie de Nogent - Parclairs"
  },
- "netty-company54396zsr-appt-46376": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 230000,
-  "surface": 53.58,
+ "iad-france-2101149": {
+  "ville": "Vincennes",
+  "prix": 435000,
+  "surface": 61,
   "chambres": 3,
   "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/netty-company54396zsr-appt-46376",
+  "url": "https://www.bienici.com/annonce/iad-france-2101149",
   "premiere_vue": "2026-12-04",
   "derniere_vue": "2026-12-04",
   "prix_historique": [
    [
     "2026-12-04",
-    230000
+    435000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Est"
  },
- "iad-france-1970730": {
-  "ville": "Fontenay-sous-Bois",
-  "prix": 345000,
-  "surface": 94,
+ "netty-loger-appt-3085": {
+  "ville": "Vincennes",
+  "prix": 525000,
+  "surface": 62.02,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/netty-loger-appt-3085",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    525000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Vincennes"
+ },
+ "ag753296-554902148": {
+  "ville": "Vincennes",
+  "prix": 590000,
+  "surface": 66,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/ag753296-554902148",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    590000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Ouest"
+ },
+ "netty-company52534xdo-appt-5140": {
+  "ville": "Vincennes",
+  "prix": 745000,
+  "surface": 79,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/netty-company52534xdo-appt-5140",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    745000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Centre Nord"
+ },
+ "ag756528-559624247": {
+  "ville": "Nogent-sur-Marne",
+  "prix": 270000,
+  "surface": 91,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/ag756528-559624247",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    270000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Nogent Village"
+ },
+ "iad-france-2073934": {
+  "ville": "Nogent-sur-Marne",
+  "prix": 348000,
+  "surface": 78,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/iad-france-2073934",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    348000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
+ },
+ "immo-facile-61708733": {
+  "ville": "Nogent-sur-Marne",
+  "prix": 360000,
+  "surface": 66,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/immo-facile-61708733",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    360000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Les Viselets"
+ },
+ "immo-facile-60492199": {
+  "ville": "Nogent-sur-Marne",
+  "prix": 395000,
+  "surface": 90.4,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/immo-facile-60492199",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    395000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Plaisance"
+ },
+ "ag753296-558982622": {
+  "ville": "Nogent-sur-Marne",
+  "prix": 410000,
+  "surface": 96,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/ag753296-558982622",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    410000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
+ },
+ "century-21-202_3558_1608": {
+  "ville": "Nogent-sur-Marne",
+  "prix": 599000,
+  "surface": 111.73,
   "chambres": 4,
   "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-1970730",
+  "url": "https://www.bienici.com/annonce/century-21-202_3558_1608",
   "premiere_vue": "2026-12-04",
   "derniere_vue": "2026-12-04",
   "prix_historique": [
    [
     "2026-12-04",
-    345000
+    599000
    ]
   ],
-  "retiree": null
+  "retiree": null,
+  "quartier": "Nogent Village"
+ },
+ "immo-facile-61720079": {
+  "ville": "Nogent-sur-Marne",
+  "prix": 599000,
+  "surface": 111.73,
+  "chambres": 4,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/immo-facile-61720079",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    599000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Nogent Village"
+ },
+ "immo-facile-61473657": {
+  "ville": "Nogent-sur-Marne",
+  "prix": 649000,
+  "surface": 115.66,
+  "chambres": 4,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/immo-facile-61473657",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    649000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Les Viselets"
+ },
+ "iad-france-2050766": {
+  "ville": "Nogent-sur-Marne",
+  "prix": 775000,
+  "surface": 111,
+  "chambres": 4,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/iad-france-2050766",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    775000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
+ },
+ "netty-company51105kou-appt-2581": {
+  "ville": "Nogent-sur-Marne",
+  "prix": 799000,
+  "surface": 135,
+  "chambres": 4,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/netty-company51105kou-appt-2581",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    799000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Le Port sous La Lune"
+ },
+ "nestenn-1-99939742738": {
+  "ville": "Montreuil",
+  "prix": 399000,
+  "surface": 86.29,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/nestenn-1-99939742738",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    399000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Bas Montreuil - Etienne Marcel - Chanzy"
+ },
+ "century-21-202_3343_2406": {
+  "ville": "Montreuil",
+  "prix": 399000,
+  "surface": 82.93,
+  "chambres": 4,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/century-21-202_3343_2406",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    399000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Bas Montreuil - Etienne Marcel - Chanzy"
+ },
+ "safti-1-1709951": {
+  "ville": "Montreuil",
+  "prix": 412000,
+  "surface": 67,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/safti-1-1709951",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    412000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "La Noue Clos Français"
+ },
+ "century-21-202_3192_14451": {
+  "ville": "Montreuil",
+  "prix": 420000,
+  "surface": 93.05,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/century-21-202_3192_14451",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    420000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Bas Montreuil - République"
+ },
+ "iad-france-2086764": {
+  "ville": "Montreuil",
+  "prix": 640000,
+  "surface": 107.44,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/iad-france-2086764",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    640000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Bas Montreuil - Etienne Marcel - Chanzy"
+ },
+ "laforet-immo-facile-53009000": {
+  "ville": "Montreuil",
+  "prix": 654000,
+  "surface": 155.88,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/laforet-immo-facile-53009000",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    654000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "La Noue Clos Français"
+ },
+ "ag753296-557629760": {
+  "ville": "Montreuil",
+  "prix": 700000,
+  "surface": 119,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/ag753296-557629760",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    700000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Bas Montreuil - Bobillot"
+ },
+ "iad-france-2131136": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 270000,
+  "surface": 77,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/iad-france-2131136",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    270000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Adamville"
+ },
+ "safti-1-1715520": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 289000,
+  "surface": 65,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/safti-1-1715520",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    289000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "La Pie"
+ },
+ "iad-france-2123415": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 320000,
+  "surface": 77.64,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/iad-france-2123415",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    320000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Les Mûriers"
+ },
+ "safti-1-1643220": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 320000,
+  "surface": 77,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/safti-1-1643220",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    320000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Les Mûriers"
+ },
+ "century-21-202_3887_5": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 320000,
+  "surface": 64.06,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/century-21-202_3887_5",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    320000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Vieux-Saint-Maur"
+ },
+ "century-21-202_2135_15557": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 370000,
+  "surface": 96,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/century-21-202_2135_15557",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    370000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Adamville"
+ },
+ "netty-company51692kel-appt-160677": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 380000,
+  "surface": 70.42,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/netty-company51692kel-appt-160677",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    380000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Saint-Maur-des-Fossés"
+ },
+ "flatbay-112791": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 418000,
+  "surface": 71.61,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/flatbay-112791",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    418000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Adamville"
+ },
+ "immo-facile-57318470": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 439000,
+  "surface": 80,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/immo-facile-57318470",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    439000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Adamville"
+ },
+ "ag943091-558107939": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 445000,
+  "surface": 78,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/ag943091-558107939",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    445000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Saint-Maur-Créteil"
+ },
+ "century-21-202_3677_438": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 483000,
+  "surface": 92.76,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/century-21-202_3677_438",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    483000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "La Pie"
+ },
+ "iad-france-2029571": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 520000,
+  "surface": 98.5,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/iad-france-2029571",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    520000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "La Pie"
+ },
+ "iad-france-2163414": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 522000,
+  "surface": 79,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/iad-france-2163414",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    522000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "La Varenne"
+ },
+ "century-21-202_2135_16004": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 535000,
+  "surface": 92.75,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/century-21-202_2135_16004",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    535000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "La Pie"
+ },
+ "century-21-202_2135_16296": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 550000,
+  "surface": 99.32,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/century-21-202_2135_16296",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    550000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Parc de Saint-Maur"
+ },
+ "iad-france-2171851": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 600000,
+  "surface": 76.6,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/iad-france-2171851",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    600000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "La Varenne"
+ },
+ "ifsp6a-5230036": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 699000,
+  "surface": 83.78,
+  "chambres": 3,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/ifsp6a-5230036",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    699000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Adamville"
+ },
+ "safti-1-1745476": {
+  "ville": "Saint-Maur-des-Fossés",
+  "prix": 720000,
+  "surface": 136,
+  "chambres": 4,
+  "ascenseur": false,
+  "url": "https://www.bienici.com/annonce/safti-1-1745476",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    720000
+   ]
+  ],
+  "retiree": null,
+  "quartier": "Adamville"
  },
  "immo-facile-61790087": {
   "ville": "Fontenay-sous-Bois",
+  "quartier": "Centre-ville",
   "prix": 360000,
   "surface": 66,
   "chambres": 3,
@@ -4368,42 +4751,135 @@
   ],
   "retiree": null
  },
- "netty-company54396zsr-appt-46390": {
+ "immo-facile-57762714": {
   "ville": "Fontenay-sous-Bois",
-  "prix": 426000,
-  "surface": 94.84,
-  "chambres": 5,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/netty-company54396zsr-appt-46390",
+  "quartier": "Centre-ville",
+  "prix": 399000,
+  "surface": 82,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/immo-facile-57762714",
   "premiere_vue": "2026-12-04",
   "derniere_vue": "2026-12-04",
   "prix_historique": [
    [
     "2026-12-04",
-    426000
+    399000
    ]
   ],
   "retiree": null
  },
- "safti-1-1696749": {
+ "century-21-202_3219_10235": {
   "ville": "Fontenay-sous-Bois",
-  "prix": 430000,
-  "surface": 82,
+  "quartier": "Centre-ville",
+  "prix": 399000,
+  "surface": 75.43,
   "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/safti-1-1696749",
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/century-21-202_3219_10235",
   "premiere_vue": "2026-12-04",
   "derniere_vue": "2026-12-04",
   "prix_historique": [
    [
     "2026-12-04",
-    430000
+    399000
+   ]
+  ],
+  "retiree": null
+ },
+ "immo-facile-61666562": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Centre-ville",
+  "prix": 399000,
+  "surface": 75,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/immo-facile-61666562",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    399000
+   ]
+  ],
+  "retiree": null
+ },
+ "century-21-202_3219_10094": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 410000,
+  "surface": 72,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/century-21-202_3219_10094",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    410000
+   ]
+  ],
+  "retiree": null
+ },
+ "immo-facile-61744679": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 410000,
+  "surface": 72,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/immo-facile-61744679",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    410000
+   ]
+  ],
+  "retiree": null
+ },
+ "immo-facile-61356749": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 410000,
+  "surface": 71.8,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/immo-facile-61356749",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    410000
+   ]
+  ],
+  "retiree": null
+ },
+ "ag756444-554164655": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Parapluies",
+  "prix": 413000,
+  "surface": 94,
+  "chambres": 3,
+  "ascenseur": null,
+  "url": "https://www.bienici.com/annonce/ag756444-554164655",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    413000
    ]
   ],
   "retiree": null
  },
  "ag571045-553250087": {
   "ville": "Fontenay-sous-Bois",
+  "quartier": "Centre-ville",
   "prix": 440000,
   "surface": 82,
   "chambres": 4,
@@ -4419,8 +4895,63 @@
   ],
   "retiree": null
  },
+ "immo-facile-61697085": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Parapluies",
+  "prix": 449000,
+  "surface": 87,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/immo-facile-61697085",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    449000
+   ]
+  ],
+  "retiree": null
+ },
+ "hektor-11_EXPERTIMO22-167784": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Centre-ville",
+  "prix": 480000,
+  "surface": 84.76,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/hektor-11_EXPERTIMO22-167784",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    480000
+   ]
+  ],
+  "retiree": null
+ },
+ "immo-facile-61725908": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 484000,
+  "surface": 90,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/immo-facile-61725908",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    484000
+   ]
+  ],
+  "retiree": null
+ },
  "ag750129-564781844": {
   "ville": "Fontenay-sous-Bois",
+  "quartier": "Rigollots",
   "prix": 504000,
   "surface": 90,
   "chambres": 3,
@@ -4438,6 +4969,7 @@
  },
  "ag440414-517683368": {
   "ville": "Fontenay-sous-Bois",
+  "quartier": "Centre-ville",
   "prix": 530000,
   "surface": 105,
   "chambres": 5,
@@ -4455,6 +4987,7 @@
  },
  "iad-france-2170220": {
   "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
   "prix": 560000,
   "surface": 81,
   "chambres": 3,
@@ -4472,6 +5005,7 @@
  },
  "era-2-61798433": {
   "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
   "prix": 567000,
   "surface": 81.04,
   "chambres": 3,
@@ -4489,6 +5023,7 @@
  },
  "ag440414-552427571": {
   "ville": "Fontenay-sous-Bois",
+  "quartier": "Rigollots",
   "prix": 575000,
   "surface": 108,
   "chambres": 3,
@@ -4504,8 +5039,153 @@
   ],
   "retiree": null
  },
+ "iad-france-2114522": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 585000,
+  "surface": 116,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/iad-france-2114522",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    585000
+   ]
+  ],
+  "retiree": null
+ },
+ "iad-france-2031957": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Parapluies",
+  "prix": 589000,
+  "surface": 125,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/iad-france-2031957",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    589000
+   ]
+  ],
+  "retiree": null
+ },
+ "hektor-SIAMO94300-1192": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Centre-ville",
+  "prix": 595000,
+  "surface": 96.4,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/hektor-SIAMO94300-1192",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    595000
+   ]
+  ],
+  "retiree": null
+ },
+ "immo-facile-60675517": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 599000,
+  "surface": 84.05,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/immo-facile-60675517",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    599000
+   ]
+  ],
+  "retiree": null
+ },
+ "ag756444-531195566": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Parapluies",
+  "prix": 645000,
+  "surface": 150,
+  "chambres": 3,
+  "ascenseur": null,
+  "url": "https://www.bienici.com/annonce/ag756444-531195566",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    645000
+   ]
+  ],
+  "retiree": null
+ },
+ "apimo-87672744": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Rigollots",
+  "prix": 648000,
+  "surface": 93,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/apimo-87672744",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    648000
+   ]
+  ],
+  "retiree": null
+ },
+ "immo-facile-61688074": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 649000,
+  "surface": 105,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/immo-facile-61688074",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    649000
+   ]
+  ],
+  "retiree": null
+ },
+ "era-2-61628533": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 650000,
+  "surface": 78,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/era-2-61628533",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    650000
+   ]
+  ],
+  "retiree": null
+ },
  "iad-france-2110495": {
   "ville": "Fontenay-sous-Bois",
+  "quartier": "Rigollots",
   "prix": 680000,
   "surface": 111,
   "chambres": 3,
@@ -4521,8 +5201,45 @@
   ],
   "retiree": null
  },
+ "ag340369-489672221": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Centre-ville",
+  "prix": 689000,
+  "surface": 113,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/ag340369-489672221",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    689000
+   ]
+  ],
+  "retiree": null
+ },
+ "iad-france-1921196": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Centre-ville",
+  "prix": 695000,
+  "surface": 113,
+  "chambres": 3,
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/iad-france-1921196",
+  "premiere_vue": "2026-12-04",
+  "derniere_vue": "2026-12-04",
+  "prix_historique": [
+   [
+    "2026-12-04",
+    695000
+   ]
+  ],
+  "retiree": null
+ },
  "century-21-202_3219_9848": {
   "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
   "prix": 699000,
   "surface": 95.53,
   "chambres": 3,
@@ -4538,665 +5255,74 @@
   ],
   "retiree": null
  },
- "iad-france-2101149": {
-  "ville": "Vincennes",
-  "prix": 435000,
-  "surface": 61,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2101149",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    435000
-   ]
-  ],
-  "retiree": null
- },
- "netty-loger-appt-3085": {
-  "ville": "Vincennes",
-  "prix": 525000,
-  "surface": 62.02,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/netty-loger-appt-3085",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    525000
-   ]
-  ],
-  "retiree": null
- },
- "ag753296-554902148": {
-  "ville": "Vincennes",
-  "prix": 590000,
-  "surface": 66,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ag753296-554902148",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    590000
-   ]
-  ],
-  "retiree": null
- },
- "netty-company52534xdo-appt-5140": {
-  "ville": "Vincennes",
-  "prix": 745000,
-  "surface": 79,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/netty-company52534xdo-appt-5140",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    745000
-   ]
-  ],
-  "retiree": null
- },
- "ag756528-559624247": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 270000,
-  "surface": 91,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ag756528-559624247",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    270000
-   ]
-  ],
-  "retiree": null
- },
- "iad-france-2073934": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 348000,
-  "surface": 78,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2073934",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    348000
-   ]
-  ],
-  "retiree": null
- },
- "immo-facile-61708733": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 360000,
-  "surface": 66,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/immo-facile-61708733",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    360000
-   ]
-  ],
-  "retiree": null
- },
- "immo-facile-60492199": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 395000,
-  "surface": 90.4,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/immo-facile-60492199",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    395000
-   ]
-  ],
-  "retiree": null
- },
- "ag753296-558982622": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 410000,
-  "surface": 96,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ag753296-558982622",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    410000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_3558_1608": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 599000,
-  "surface": 111.73,
-  "chambres": 4,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/century-21-202_3558_1608",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    599000
-   ]
-  ],
-  "retiree": null
- },
- "immo-facile-61720079": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 599000,
-  "surface": 111.73,
-  "chambres": 4,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/immo-facile-61720079",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    599000
-   ]
-  ],
-  "retiree": null
- },
- "immo-facile-61473657": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 649000,
-  "surface": 115.66,
-  "chambres": 4,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/immo-facile-61473657",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    649000
-   ]
-  ],
-  "retiree": null
- },
- "iad-france-2050766": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 775000,
-  "surface": 111,
-  "chambres": 4,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2050766",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    775000
-   ]
-  ],
-  "retiree": null
- },
- "netty-company51105kou-appt-2581": {
-  "ville": "Nogent-sur-Marne",
-  "prix": 799000,
-  "surface": 135,
-  "chambres": 4,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/netty-company51105kou-appt-2581",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    799000
-   ]
-  ],
-  "retiree": null
- },
- "nestenn-1-99939742738": {
-  "ville": "Montreuil",
-  "prix": 399000,
-  "surface": 86.29,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/nestenn-1-99939742738",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    399000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_3343_2406": {
-  "ville": "Montreuil",
-  "prix": 399000,
-  "surface": 82.93,
-  "chambres": 4,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/century-21-202_3343_2406",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    399000
-   ]
-  ],
-  "retiree": null
- },
- "safti-1-1709951": {
-  "ville": "Montreuil",
-  "prix": 412000,
-  "surface": 67,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/safti-1-1709951",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    412000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_3192_14451": {
-  "ville": "Montreuil",
-  "prix": 420000,
-  "surface": 93.05,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/century-21-202_3192_14451",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    420000
-   ]
-  ],
-  "retiree": null
- },
- "iad-france-2086764": {
-  "ville": "Montreuil",
-  "prix": 640000,
-  "surface": 107.44,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2086764",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    640000
-   ]
-  ],
-  "retiree": null
- },
- "laforet-immo-facile-53009000": {
-  "ville": "Montreuil",
-  "prix": 654000,
-  "surface": 155.88,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/laforet-immo-facile-53009000",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    654000
-   ]
-  ],
-  "retiree": null
- },
- "ag753296-557629760": {
-  "ville": "Montreuil",
-  "prix": 700000,
-  "surface": 119,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ag753296-557629760",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    700000
-   ]
-  ],
-  "retiree": null
- },
- "iad-france-2131136": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 270000,
-  "surface": 77,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2131136",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    270000
-   ]
-  ],
-  "retiree": null
- },
- "safti-1-1715520": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 289000,
-  "surface": 65,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/safti-1-1715520",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    289000
-   ]
-  ],
-  "retiree": null
- },
- "iad-france-2123415": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 320000,
-  "surface": 77.64,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2123415",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    320000
-   ]
-  ],
-  "retiree": null
- },
- "safti-1-1643220": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 320000,
-  "surface": 77,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/safti-1-1643220",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    320000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_3887_5": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 320000,
-  "surface": 64.06,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/century-21-202_3887_5",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    320000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_2135_15557": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 370000,
-  "surface": 96,
+ "immo-facile-60005604": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Centre-ville",
+  "prix": 734000,
+  "surface": 113.36,
   "chambres": 3,
   "ascenseur": true,
-  "url": "https://www.bienici.com/annonce/century-21-202_2135_15557",
+  "url": "https://www.bienici.com/annonce/immo-facile-60005604",
   "premiere_vue": "2026-12-04",
   "derniere_vue": "2026-12-04",
   "prix_historique": [
    [
     "2026-12-04",
-    370000
+    734000
    ]
   ],
   "retiree": null
  },
- "netty-company51692kel-appt-160677": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 380000,
-  "surface": 70.42,
+ "era-2-57252388": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 740000,
+  "surface": 91.28,
   "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/netty-company51692kel-appt-160677",
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/era-2-57252388",
   "premiere_vue": "2026-12-04",
   "derniere_vue": "2026-12-04",
   "prix_historique": [
    [
     "2026-12-04",
-    380000
+    740000
    ]
   ],
   "retiree": null
  },
- "flatbay-112791": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 418000,
-  "surface": 71.61,
+ "era-2-61561787": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 756000,
+  "surface": 115.84,
   "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/flatbay-112791",
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/era-2-61561787",
   "premiere_vue": "2026-12-04",
   "derniere_vue": "2026-12-04",
   "prix_historique": [
    [
     "2026-12-04",
-    418000
+    756000
    ]
   ],
   "retiree": null
  },
- "immo-facile-57318470": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 439000,
-  "surface": 80,
+ "century-21-202_3219_9504": {
+  "ville": "Fontenay-sous-Bois",
+  "quartier": "Proche Bois de Vincennes - Rer A",
+  "prix": 756000,
+  "surface": 115,
   "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/immo-facile-57318470",
+  "ascenseur": true,
+  "url": "https://www.bienici.com/annonce/century-21-202_3219_9504",
   "premiere_vue": "2026-12-04",
   "derniere_vue": "2026-12-04",
   "prix_historique": [
    [
     "2026-12-04",
-    439000
-   ]
-  ],
-  "retiree": null
- },
- "ag943091-558107939": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 445000,
-  "surface": 78,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ag943091-558107939",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    445000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_3677_438": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 483000,
-  "surface": 92.76,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/century-21-202_3677_438",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    483000
-   ]
-  ],
-  "retiree": null
- },
- "iad-france-2029571": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 520000,
-  "surface": 98.5,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2029571",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    520000
-   ]
-  ],
-  "retiree": null
- },
- "iad-france-2163414": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 522000,
-  "surface": 79,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2163414",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    522000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_2135_16004": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 535000,
-  "surface": 92.75,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/century-21-202_2135_16004",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    535000
-   ]
-  ],
-  "retiree": null
- },
- "century-21-202_2135_16296": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 550000,
-  "surface": 99.32,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/century-21-202_2135_16296",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    550000
-   ]
-  ],
-  "retiree": null
- },
- "iad-france-2171851": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 600000,
-  "surface": 76.6,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/iad-france-2171851",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    600000
-   ]
-  ],
-  "retiree": null
- },
- "ifsp6a-5230036": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 699000,
-  "surface": 83.78,
-  "chambres": 3,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/ifsp6a-5230036",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    699000
-   ]
-  ],
-  "retiree": null
- },
- "safti-1-1745476": {
-  "ville": "Saint-Maur-des-Fossés",
-  "prix": 720000,
-  "surface": 136,
-  "chambres": 4,
-  "ascenseur": false,
-  "url": "https://www.bienici.com/annonce/safti-1-1745476",
-  "premiere_vue": "2026-12-04",
-  "derniere_vue": "2026-12-04",
-  "prix_historique": [
-   [
-    "2026-12-04",
-    720000
+    756000
    ]
   ],
   "retiree": null

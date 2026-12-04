@@ -6,6 +6,7 @@ HIST = os.path.join(DIR, "historique.json")
 ZONES = {"Le Perreux-sur-Marne": "-108312", "Fontenay-sous-Bois": "-109366", "Vincennes": "-108346",
          "Nogent-sur-Marne": "-109361", "Montreuil": "-129423", "Saint-Maur-des-Fossés": "-50964"}
 BAS_MONTREUIL_LON = 2.435
+FONTENAY_QUARTIERS = {"Centre-ville", "Proche Bois de Vincennes - Rer A", "Rigollots", "Parapluies"}  # Fontenay-Village au sens de Théophile
 
 def get(url):
     out = subprocess.run(["curl", "-s", "-m", "30", "-A", "Mozilla/5.0", url], capture_output=True, text=True).stdout
@@ -26,7 +27,10 @@ def collect():
                 lon = ((a.get("blurInfo") or {}).get("position") or {}).get("lon")
                 if ville == "Montreuil" and (lon is None or lon >= BAS_MONTREUIL_LON):
                     continue
-                ads[a["id"]] = {"ville": ville, "prix": a["price"], "surface": a.get("surfaceArea"),
+                quartier = (a.get("district") or {}).get("libelle")
+                if ville == "Fontenay-sous-Bois" and quartier not in FONTENAY_QUARTIERS:
+                    continue
+                ads[a["id"]] = {"ville": ville, "quartier": quartier, "prix": a["price"], "surface": a.get("surfaceArea"),
                                 "chambres": a.get("bedroomsQuantity"), "ascenseur": a.get("hasElevator"),
                                 "url": "https://www.bienici.com/annonce/" + a["id"]}
             start += len(page)

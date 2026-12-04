@@ -1,6 +1,6 @@
 # Projet : appartement dans l'Est parisien
 
-État au 4 décembre 2026. Critères : 3 chambres minimum, ascenseur obligatoire, espace de télétravail (bureau, grand séjour, ou 4e chambre), 800 k€ tout compris (notaire et travaux), préférence pour un bien à rénover. Secteurs : Le Perreux, Fontenay, Vincennes, Bas-Montreuil (longitude < 2,435), Nogent, Saint-Maur (Vieux Saint-Maur en priorité).
+État au 4 décembre 2026. Critères : 3 chambres minimum, ascenseur obligatoire, espace de télétravail (bureau, grand séjour, ou 4e chambre), 800 k€ tout compris (notaire et travaux), préférence pour un bien à rénover. Secteurs : Le Perreux, Fontenay (Village seulement : quartiers Bien'ici Centre-ville, Proche Bois de Vincennes - Rer A, Rigollots, Parapluies ; pas le Plateau, Val de Fontenay, Verdun ni Victor Hugo), Vincennes, Bas-Montreuil (longitude < 2,435), Nogent, Saint-Maur (Vieux Saint-Maur en priorité).
 
 Livrables : tableau https://claude.ai/artifact/EYTWYDcfmh2XKXpjBBwdC4, liste classée https://claude.ai/artifact/LgvXfQKSvaWmGwM5bBcuBb, tableau du conseil https://claude.ai/artifact/JQKvXTxatZNqVyDeRXgM54.
 
