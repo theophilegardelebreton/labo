@@ -28,3 +28,7 @@ Le Directeur général relit ce fichier au début de chaque séance `/board` et 
 - Dans un texte destiné à Théophile, distinguer ce qui est écrit dans la source de ce qui est déduit : une déduction présentée comme un fait a été prise à défaut par le contrôle, et elle ne doit pas peser autant qu'un fait dans un score.
 - Une règle annoncée dans le texte d'un livrable n'était pas appliquée aux données (des biens « retirés » restaient dans la liste) : chaque règle écrite doit être un filtre dans le code, vérifié ligne par ligne au contrôle.
 - Le contrôleur sans contexte a contesté un choix fait par Théophile lui-même : lui transmettre à chaque contrôle le registre complet des critères décidés, avec les mots exacts de Théophile.
+
+- Pour un montage de fichiers multimédias, vérifier l'ordre et le contenu par transcription automatique des sources avant tout traitement, et faire contrôler le résultat final de la même façon, sans se fier aux noms de fichiers.
+- Distinguer un défaut présent dans les sources d'un défaut introduit par le traitement : mesurer le même indicateur dans les deux, pour ne corriger que ce qui vient du montage.
+- Quand une pièce attendue manque, le signaler franchement au livrable et proposer de l'ajouter plus tard plutôt que de la fabriquer.
